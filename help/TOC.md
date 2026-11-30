@@ -8,10 +8,10 @@ user-guide-description: Documentación de producto para Adobe Campaign Classic v
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
+source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
 workflow-type: tm+mt
-source-wordcount: '1350'
-ht-degree: 97%
+source-wordcount: '1227'
+ht-degree: 96%
 ---
 
 # Documentación de Adobe Campaign Classic v7 {#using}
@@ -42,16 +42,7 @@ ht-degree: 97%
   + Administración de perfiles {#profile-management}
     + [Acerca de los perfiles](platform/using/about-profiles.md)
     + [Actualización de datos](platform/using/updating-data.md)
-  + Importación y exportación de datos {#importing-and-exporting-data}
-    + Creación de importaciones y exportaciones genéricas {#generic-imports-exports}
-      + [Monitorización de la ejecución de trabajos](platform/using/monitoring-jobs-execution.md)
-      + [Muestras de importación genéricas](platform/using/import-operations-samples.md)
-    + Administración del cifrado y la compresión de datos {#managing-data-encryption-compression}
-      + [Descompresión o descifrado de un archivo antes de procesarlo](platform/using/unzip-decrypt.md)
-      + [Compresión o cifrado de un archivo antes de procesarlo](platform/using/zip-encrypt.md)
-    + Prácticas recomendadas y solución de problemas {#best-practices}
-      + [Prácticas recomendadas de importación y exportación](platform/using/import-export-best-practices.md)
-      + [Prácticas recomendadas y solución de problemas del servidor SFTP](platform/using/sftp-server-usage.md)
+  + [Importación y exportación de datos](platform/using/import-and-export-data.md)
   + Permisos {#permissions}
     + [Introducción a los permisos](platform/using/access-management.md)
     + Autenticación nativa (heredada) {#native}
@@ -269,14 +260,6 @@ ht-degree: 97%
     + [Editar la jerarquía de Explorer](configuration/using/edition.md)
   + Usar una tabla de destinatarios personalizada {#use-a-custom-recipient-table}
     + [Acerca de la tabla de destinatarios personalizada](configuration/using/about-custom-recipient-table.md)
-    + [Características del esquema](configuration/using/schema-characteristics.md)
-    + [Asignación de destino](configuration/using/target-mapping.md)
-    + [Configuración de la interfaz](configuration/using/configuring-the-interface.md)
-    + [Direcciones semilla](configuration/using/seed-addresses.md)
-    + [Creación de filtros](configuration/using/creating-filters.md)
-    + [Creación de una lista de perfiles a partir de un flujo de trabajo](configuration/using/creating-a-profile-list-with-a-workflow.md)
-    + [Administración de flujos de trabajo](configuration/using/managing-workflows.md)
-    + [Administración de informes](configuration/using/managing-reports.md)
   + Configuración del seguimiento web {#setting-up-web-tracking}
     + [Acerca del seguimiento web](configuration/using/about-web-tracking.md)
     + [Modo de seguimiento web](configuration/using/web-tracking-mode.md)
@@ -391,12 +374,6 @@ ht-degree: 97%
 + Integrar con [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Introducción a las integraciones de Campaign](integrations/using/about-campaign-integrations.md)
   + [Creación de la cuenta técnica de Adobe](integrations/using/oauth-technical-account.md)
-  + Activadores de Adobe Experience Cloud {#experience-triggers}
-    + [Uso de  [!DNL Experience Cloud Triggers]](integrations/using/about-triggers.md)
-    + [Configuración de canalización](integrations/using/configuring-pipeline.md)
-    + [Configuración de eventos para la implementación personalizada](integrations/using/events.md)
-    + [Supervisión de canalización](integrations/using/pipeline-monitoring.md)
-    + [Solución de problemas de canalización](integrations/using/pipeline-troubleshooting.md)
   + Fuentes y destinos de Adobe Experience Platform {#aep-sources-destinations}
     + [Trabajo con fuentes y destinos](integrations/using/get-started-sources-destinations.md)
     + [Ingesta de públicos de Adobe Experience Platform en Campaign](integrations/using/ingest-aep-data.md)
@@ -404,20 +381,7 @@ ht-degree: 97%
   + Conector de Adobe Analytics{#analytics-connector}
     + [Introducción al conector de Adobe Analytics](integrations/using/gs-aa.md)
     + [Aprovisionamiento del Conector de Adobe Analytics](integrations/using/adobe-analytics-provisioning.md)
-  + Uso compartido de públicos {#audience-sharing}
-    + [Uso compartido de públicos con  [!DNL Adobe CX Enterprise]](integrations/using/sharing-audiences-with-adobe-experience-cloud.md)
-    + [Envío de una solicitud a Adobe](integrations/using/submitting-request-to-adobe.md)
-    + [Configuración de la integración de públicos compartidos en  [!DNL Adobe Campaign]](integrations/using/configuring-shared-audiences-integration-in-adobe-campaign.md)
-    + {hide-from-toc}[Resolución de problemas](integrations/using/integrations-troubleshooting.md)
-    + [Importación y exportación de públicos](integrations/using/importing-and-exporting-audiences.md)
-  + Uso compartido de recursos {#asset-sharing}
-    + [Uso compartido de recursos con  [!DNL Adobe CX Enterprise]](integrations/using/sharing-assets-with-adobe-experience-cloud.md)
-    + [Configuración del acceso a  [!DNL Assets]](integrations/using/configuring-access-to-assets.md)
-    + [Inserción de un recurso compartido](integrations/using/inserting-a-shared-asset.md)
-  + Adobe Experience Manager {#adobe-experience-manager}
-    + [Configuración de la integración](integrations/using/configuring-the-integration.md)
-  + Adobe Target {#adobe-target}
-    + [Configuración de la integración con  [!DNL Adobe Target]](integrations/using/configuring-the-integration-with-adobe-target.md)
+  + [Otras características específicas de la integración de v7](integrations/using/other-v7-specificities.md)
 + Integración con medios sociales {#integrating-with-social-media}
   + [Acerca del marketing social](social/using/about-social-marketing.md)
 + Notas técnicas {#technotes}
