@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Implementation
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: b465480b35e0fa38bee7a1760a05f984b46e9366
 workflow-type: tm+mt
-source-wordcount: '1321'
+source-wordcount: '1335'
 ht-degree: 3%
 ---
 # Duplicación de entornos{#duplicating-environments}
@@ -121,7 +121,7 @@ Compruebe que el número de opciones/cuentas exportadas sea igual al número de 
 >
 >El número de líneas que se van a exportar en una exportación de paquete es de 1000 líneas. Si el número de opciones o cuentas externas es superior a 1000, debe realizar varias exportaciones.
 > 
->Para obtener más información, consulte [esta sección](../../platform/using/working-with-data-packages.md#exporting-packages).
+>Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Documentación de Campaign v8).
 
 >[!NOTE]
 >

@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Security
   - id: df401a2a-327d-468c-a5e4-b7b7ccd071a0
     internal-label: Data integration
-source-git-commit: a43e591a565a18d79f583d975e3e812c5435b0c0
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1557'
 ht-degree: 47%
@@ -66,7 +66,7 @@ Este programa tiene tres objetivos principales:
 * **MID/RT**: servidores de ejecución de mensajes alojados en Adobe Cloud (MID para campañas por lotes y RT para mensajes unitarios en tiempo real)
 * **Programa de actualización anual**: este programa proporciona seguridad mejorada, soporte mejorado, mantenimiento y estabilidad mejorados. También facilita las futuras actualizaciones y proporciona acceso a nuevas funciones en Campaign.  [Más información](../../rn/using/rn-overview.md#yearly-upgrade).
 * **AWS** - Amazon Web Service (nube pública de Amazon)
-* **SFTP** - Protocolo seguro de transferencia de archivos. [Más información](../../platform/using/sftp-server-usage.md).
+* **SFTP** - Protocolo seguro de transferencia de archivos. [Más información](../../platform/using/import-and-export-data.md).
 
 
 >[!NOTE]
@@ -111,7 +111,7 @@ Este programa tiene tres objetivos principales:
 
 Para comenzar como es debido, las cuentas que requieran esta migración recibirán un mensaje de Adobe por correo electrónico con una cronología y acceso a la documentación. Esta notificación le indica que se ha programado la migración de su cuenta.
 
-Se puede iniciar una migración [abriendo un nuevo ticket de soporte al Servicio de atención al cliente](https://experienceleague.adobe.com/es?support-solution=Campaign#support). Utilice la línea de asunto &quot;Migrar a AWS&quot;.
+Se puede iniciar una migración [abriendo un nuevo ticket de soporte al Servicio de atención al cliente](https://experienceleague.adobe.com/?support-solution=Campaign#support). Utilice la línea de asunto &quot;Migrar a AWS&quot;.
 
 ### ¿Es obligatoria esta migración?
 
