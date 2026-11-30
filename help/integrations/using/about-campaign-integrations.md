@@ -53,9 +53,9 @@ La lista completa de soluciones y servicios de aplicaciones de Adobe que se pued
 
 >[!NOTE]
 >
->Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre cómo conectar Campaign con las soluciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target=_blank}.
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre cómo conectar Campaign con las soluciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target=_blank}.
 >
->[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}
+>[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
 >[!CAUTION]
 >
@@ -96,15 +96,15 @@ Estas integraciones son comunes en las versiones 7 y 8 de Campaign. Solo se docu
  <tbody> 
   <tr> 
    <td> <strong>Adobe Experience Manager</strong><br /> </td> 
-   <td> Configure esta integración para crear contenido de correo electrónico o formularios asignados a la base de datos de Adobe Campaign directamente en <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con Adobe Experience Manager. Consulte también <a href="other-v7-specificities.md#aem">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure esta integración para crear contenido de correo electrónico o formularios asignados a la base de datos de Adobe Campaign directamente en <strong>Adobe Experience Manager</strong>.<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-aem" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con Adobe Experience Manager. Consulte también <a href="other-v7-specificities.md#aem">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Target</strong><br /> </td> 
-   <td> Configure esta integración para insertar imágenes que <strong>Adobe Target</strong> calcula dinámicamente cuando se abre el correo electrónico que Adobe Campaign crea y envía<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con Adobe Target. Consulte también <a href="other-v7-specificities.md#target">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure esta integración para insertar imágenes que <strong>Adobe Target</strong> calcula dinámicamente cuando se abre el correo electrónico que Adobe Campaign crea y envía<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-at" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con Adobe Target. Consulte también <a href="other-v7-specificities.md#target">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Configure esta integración para compartir audiencias entre las soluciones de CX Enterprise y las aplicaciones que use.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Obtenga más información</a> sobre las integraciones de Adobe Campaign y Adobe Audience Manager. Consulte también <a href="other-v7-specificities.md#audience-sharing">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure esta integración para compartir audiencias entre las soluciones de CX Enterprise y las aplicaciones que use.<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Obtenga más información</a> sobre las integraciones de Adobe Campaign y Adobe Audience Manager. Consulte también <a href="other-v7-specificities.md#audience-sharing">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Recursos</strong><br /> </td> 
@@ -116,7 +116,7 @@ Estas integraciones son comunes en las versiones 7 y 8 de Campaign. Solo se docu
   </tr> 
   <tr> 
    <td> <strong>Activadores de Experience Cloud</strong><br /> </td> 
-   <td> Configure la integración entre los <strong>Activadores de Adobe Experience Cloud</strong> y Adobe Campaign para enviar mensajes de correo electrónico personalizados a sus clientes como reacción ante comportamientos específicos que se rastrean en el sitio web de Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con los activadores de Experience Cloud. Consulte también <a href="other-v7-specificities.md#triggers">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure la integración entre los <strong>Activadores de Adobe Experience Cloud</strong> y Adobe Campaign para enviar mensajes de correo electrónico personalizados a sus clientes como reacción ante comportamientos específicos que se rastrean en el sitio web de Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con los activadores de Experience Cloud. Consulte también <a href="other-v7-specificities.md#triggers">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
  </tbody> 
 </table>

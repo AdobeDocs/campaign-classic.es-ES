@@ -44,11 +44,11 @@ ht-degree: 33%
 ---
 # Otras características específicas de la integración de v7 {#other-v7-specificities}
 
-Las siguientes integraciones son comunes en las versiones 7 y 8 de Campaign. Están documentados en la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Esta página describe lo que se aplica solo a las implementaciones locales e híbridas.
+Las siguientes integraciones son comunes en las versiones 7 y 8 de Campaign. Están documentados en la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target="_blank"}. Esta página describe lo que se aplica solo a las implementaciones locales e híbridas.
 
 ## Déclencheur de Experience Cloud {#triggers}
 
-Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
+Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-triggers){target="_blank"}.
 
 Estas son las características específicas de las implementaciones locales e híbridas:
 
@@ -69,7 +69,7 @@ Estas son las características específicas de las implementaciones locales e h�
 
 ## Adobe Experience Manager {#aem}
 
-Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
+Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-aem){target="_blank"}.
 
 Estas son las características específicas de las implementaciones locales e híbridas:
 
@@ -97,7 +97,7 @@ Los activos compartidos desde Adobe Experience Cloud se pueden utilizar en los m
 
      ![](assets/dam_insert_image_standard.png)
 
-   * Si está usando el [modo de edición avanzado](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentación de Campaign v8) (DCE), vaya a un bloque de imagen y, a través del menú contextual, seleccione **[!UICONTROL Select a shared asset]**.
+   * Si está usando el [modo de edición avanzado](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/editing-html-content/about-campaign-html-editor){target="_blank"} (documentación de Campaign v8) (DCE), vaya a un bloque de imagen y, a través del menú contextual, seleccione **[!UICONTROL Select a shared asset]**.
 
      ![](assets/dam_insert_image_dce.png)
 
@@ -113,11 +113,11 @@ Los activos compartidos desde Adobe Experience Cloud se pueden utilizar en los m
 
 >[!NOTE]
 >
->Si se utiliza la integración con Adobe Target, se puede utilizar una imagen compartida como imagen predeterminada. Consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentación de Campaign v8).
+>Si se utiliza la integración con Adobe Target, se puede utilizar una imagen compartida como imagen predeterminada. Consulte [esta página](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-at){target="_blank"} (documentación de Campaign v8).
 
 ## Adobe Target {#target}
 
-Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
+Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-at){target="_blank"}.
 
 Estas son las características específicas de las implementaciones locales e híbridas:
 
@@ -148,7 +148,7 @@ Para configurar esta integración en Adobe Campaign, siga los pasos a continuaci
 
 ## Uso compartido de públicos {#audience-sharing}
 
-Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
+Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences){target="_blank"}.
 
 Estas son las características específicas de las implementaciones locales e híbridas:
 
