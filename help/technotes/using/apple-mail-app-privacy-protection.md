@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 2%
 ---
 # Protección de privacidad de correo en la aplicación Mail de Apple
@@ -95,7 +95,7 @@ Para recopilar datos de Adobe Campaign, puede utilizar informes predeterminados 
 
 * Informe **[!UICONTROL Operating Systems]**
 
-  Para identificar la proporción de visitantes por sistema operativo y por versión, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (documentación de Campaign v8).
+  Para identificar la proporción de visitantes por sistema operativo y por versión, utilice este informe. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (documentación de Campaign v8).
 
   Puede ver el desglose de visitantes por sistema operativo en relación con la cantidad total de visitantes.
 
@@ -107,7 +107,7 @@ Para recopilar datos de Adobe Campaign, puede utilizar informes predeterminados 
 
 * Informe **[!UICONTROL Breakdown of opens]**
 
-  Para identificar la proporción de correos electrónicos abiertos por sistema operativo, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (documentación de Campaign v8).
+  Para identificar la proporción de correos electrónicos abiertos por sistema operativo, utilice este informe. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (documentación de Campaign v8).
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -127,7 +127,7 @@ En este ejemplo, un experto en marketing desea enviar una oferta de recompensa a
 
   ![](assets/identify-email-open-tracking-2.png)
 
-* Puede utilizar un filtro predefinido. Consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html?lang=es){target="_blank"}.
+* Puede utilizar un filtro predefinido. Consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/automation/workflows/use-cases/designing-queries/create-a-filter.html){target="_blank"}.
 
   ![](assets/identify-email-open-tracking-3.png)
 
@@ -172,7 +172,7 @@ Este ejemplo muestra una implementación personalizada en un solo flujo de traba
 >
 >Le recomendamos encarecidamente que pruebe y valide este paquete en un entorno que no sea de producción.
 
-Descargue el [paquete de ejemplo](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instálelo. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentación de Campaign v8).
+Descargue el [paquete de ejemplo](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instálelo. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentación de Campaign v8).
 
 Una vez instalado el paquete, puede acceder al flujo de trabajo desde la carpeta que contiene los flujos de trabajo técnicos listos para usar en su instancia:
 
@@ -360,7 +360,7 @@ Le recomendamos encarecidamente que conserve estos datos por varios motivos:
 
 * Adobe Campaign conserva estos datos durante un período limitado. El periodo de retención varía en función de la configuración de la instancia.
 
-  Compruebe la configuración de la instancia. [Más información](../../platform/using/privacy-management.md#data-retention).
+  Compruebe la configuración de la instancia. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * Además de los cambios recientes de Apple, puede utilizar los datos de seguimiento para añadir un valor inmenso y así aumentar la participación de su audiencia.
 * Apple puede introducir más cambios en su aplicación de correo nativa y en su función de protección de privacidad de correo.

@@ -8,9 +8,9 @@ user-guide-description: Documentación de producto para Adobe Campaign Classic v
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 130c4ff598cebc007b35158b6f85310c3fc54609
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '1227'
+source-wordcount: '1217'
 ht-degree: 96%
 ---
 
@@ -34,11 +34,9 @@ ht-degree: 96%
     + [Actualización de compilación](platform/using/faq-build-upgrade.md)
   + Privacidad {#privacy}
     + [Privacidad y consentimiento](platform/using/privacy-and-recommendations.md)
-    + [Administración de la privacidad](platform/using/privacy-management.md)
     + Solicitudes de privacidad {#privacy-requests}
       + [Creación y administración de solicitudes de privacidad](platform/using/privacy-requests-ui.md)
       + [Proceso de solicitud de privacidad automática](platform/using/privacy-requests-api.md)
-    + [Exclusión para la venta de información personal](platform/using/privacy-requests-ccpa.md)
   + Administración de perfiles {#profile-management}
     + [Acerca de los perfiles](platform/using/about-profiles.md)
     + [Actualización de datos](platform/using/updating-data.md)
