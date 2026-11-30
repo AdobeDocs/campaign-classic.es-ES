@@ -41,9 +41,9 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
+source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
-source-wordcount: '2181'
+source-wordcount: '2191'
 ht-degree: 2%
 ---
 # Protección de privacidad de correo en la aplicación Mail de Apple
@@ -360,7 +360,7 @@ Le recomendamos encarecidamente que conserve estos datos por varios motivos:
 
 * Adobe Campaign conserva estos datos durante un período limitado. El periodo de retención varía en función de la configuración de la instancia.
 
-  Compruebe la configuración de la instancia. [Más información](../../platform/using/privacy-management.md#data-retention).
+  Compruebe la configuración de la instancia. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/privacy/security#consent){target="_blank"}.
 
 * Además de los cambios recientes de Apple, puede utilizar los datos de seguimiento para añadir un valor inmenso y así aumentar la participación de su audiencia.
 * Apple puede introducir más cambios en su aplicación de correo nativa y en su función de protección de privacidad de correo.
