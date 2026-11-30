@@ -121,7 +121,7 @@ Compruebe que el número de opciones/cuentas exportadas sea igual al número de 
 >
 >El número de líneas que se van a exportar en una exportación de paquete es de 1000 líneas. Si el número de opciones o cuentas externas es superior a 1000, debe realizar varias exportaciones.
 > 
->Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Documentación de Campaign v8).
+>Para obtener más información, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/packages#export-packages){target="_blank"} (Documentación de Campaign v8).
 
 >[!NOTE]
 >
