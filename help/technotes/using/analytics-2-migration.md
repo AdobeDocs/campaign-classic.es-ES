@@ -17,7 +17,7 @@ feature_v2:
 subfeature_v2:
   - id: cbcf4d90-26be-46e2-b16a-aebc529dc41e
     internal-label: Analytics integration
-source-git-commit: 9c678f353d367115bc188da80f07e018c44e2612
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '889'
 ht-degree: 3%
@@ -50,7 +50,7 @@ Si se encuentra en una implementación **on-premise o híbrida**, complete los s
 1. [Actualice su entorno de Campaign](../../production/using/build-upgrade.md) a una compilación que incluya los cambios de Adobe Analytics 2.0. Puede confirmar la compilación que está ejecutando desde [!UICONTROL Help > About...] (consulte [cómo comprobar la versión de Campaign](../../platform/using/launching-adobe-campaign.md#getting-your-campaign-version)).
 1. Revise cuáles de los casos de uso anteriores se aplican a su instancia, ya que el siguiente paso depende de él.
 1. Si utiliza el flujo de remarketing, el flujo de trabajo [!UICONTROL webAnalyticsFindConverted] necesita un canal SFTP específico para intercambiar datos con Adobe Analytics 2.0. Configúrelo como se indica a continuación; de lo contrario, vaya al paso siguiente.
-   1. Aprovisionar un servidor SFTP para la instancia mediante autenticación basada en claves, siguiendo las mismas [prácticas recomendadas del servidor SFTP](../../platform/using/sftp-server-usage.md) que aplicaría a cualquier otra integración SFTP externa. Adobe proporciona [script de configuración SFTP de ejemplo](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"} para ayudarle a empezar.
+   1. Aprovisionar un servidor SFTP para la instancia mediante autenticación basada en claves, siguiendo las mismas [prácticas recomendadas del servidor SFTP](../../platform/using/import-and-export-data.md) que aplicaría a cualquier otra integración SFTP externa. Adobe proporciona [script de configuración SFTP de ejemplo](https://experience.adobe.com/#/downloads/content/software-distribution/en/campaign.html?package=/content/software-distribution/en/details.html/content/dam/campaign/public/setup_sftp.zip){target="_blank"} para ayudarle a empezar.
    1. Registre los detalles de conexión de ese servidor en Adobe Analytics ejecutando la secuencia de comandos suministrada con la nueva compilación:
 
       ```

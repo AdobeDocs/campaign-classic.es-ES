@@ -30,10 +30,10 @@ topic_v2:
     internal-label: Personalization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: fbeb3bb6f89cd0b03d1fb4551496f96eda0cbf10
+source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
-source-wordcount: '930'
-ht-degree: 41%
+source-wordcount: '934'
+ht-degree: 39%
 ---
 # Documentación de Campaign Classic v7 {#campaign-classic-documentation}
 
@@ -104,7 +104,7 @@ Para reforzar la seguridad y el proceso de autenticación, Adobe Campaign recomi
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong>Especialistas en marketing</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">Interfaz de usuario</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import" target="_blank">Importar y exportar datos</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">Crear listas</a> (documentación de Campaign v8) - <a href="delivery/using/about-services-and-subscriptions.md">Servicios y suscripciones</a> - <a href="delivery/using/communication-channels.md">Canales de comunicación</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message" target="_blank">Enviar pruebas</a> (documentación de Campaign v8) - <a href="delivery/using/get-started-a-b-testing.md">Pruebas A/B</a> - <a href="message-center/using/about-transactional-messaging.md">Transaccional mensajería</a> - <a href="interaction/using/interaction-and-offer-management.md">Interacción y administración de ofertas</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">Automatización con flujos de trabajo</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=es" target="_blank">Campaña de marketing</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">Seguimiento de mensajes</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">Creación de informes</a> (documentación de Campaign v8)
+      <strong>Especialistas en marketing</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">Interfaz de usuario</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">Importar y exportar datos</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">Crear listas</a> (documentación de Campaign v8) - <a href="delivery/using/about-services-and-subscriptions.md">Servicios y suscripciones</a> - <a href="delivery/using/communication-channels.md">Canales de comunicación</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message" target="_blank">Enviar pruebas</a> (documentación de Campaign v8) - <a href="delivery/using/get-started-a-b-testing.md">Pruebas A/B</a> - <a href="message-center/using/about-transactional-messaging.md">Transaccional mensajería</a> - <a href="interaction/using/interaction-and-offer-management.md">Interacción y administración de ofertas</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">Automatización con flujos de trabajo</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=es" target="_blank">Campaña de marketing</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">Seguimiento de mensajes</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">Creación de informes</a> (documentación de Campaign v8)
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
@@ -121,7 +121,7 @@ El contenido que se documenta en la documentación de Campaign v8 se ha eliminad
 | Si usted está buscando... | Vaya a la documentación de Campaign v8 |
 | --- | --- |
 | La interfaz de usuario | [Descubra la interfaz de usuario](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
-| Perfiles, listas, importación y exportación | [Importar perfiles y datos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import){target="_blank"} |
+| Perfiles, listas, importación y exportación | [Importar perfiles y datos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
 | Flujos de trabajo | [Acerca de los flujos de trabajo](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
 | Campañas de marketing | [Introducción a las campañas de marketing](https://experienceleague.adobe.com/es/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
 | Creación y entrega de envíos | [Crear un mensaje](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message){target="_blank"} |

@@ -4,7 +4,6 @@ title: Acerca de la tabla de destinatarios personalizada
 description: Acerca de la tabla de destinatarios personalizada
 feature: Configuration, Custom Resources
 role: User, Developer
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 exl-id: d8cea496-b3f3-420a-bf6e-b7cbb321b30d
 TQID: 'https://experienceleague.adobe.com/Okjz7RRmzZCTCBNbBqR1nHDq7ML8WjrJrs1XR0aDZSE'
 product_v2:
@@ -34,68 +33,30 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
 workflow-type: tm+mt
-source-wordcount: '698'
-ht-degree: 3%
+source-wordcount: '374'
+ht-degree: 12%
 ---
+
 # Usar una tabla de destinatarios personalizada{#about-custom-recipient-table}
 
-En esta sección se detallan los principios para utilizar una tabla de destinatarios personalizada (o externa).
+Adobe Campaign ofrece una tabla de destinatarios integrada a la que están vinculadas las funciones y los procesos predeterminados. Si esta tabla no se ajusta al modelo de datos, puede utilizar una tabla de destinatarios personalizada (o externa), que permite a Campaign procesar datos de una base de datos externa como un conjunto de perfiles para las entregas.
 
-De forma predeterminada, Adobe Campaign ofrece una tabla de destinatarios integrada a la que están vinculadas las funciones y los procesos predeterminados. La tabla de destinatarios integrada tiene una serie de campos y tablas predefinidos que se pueden ampliar fácilmente con una tabla de extensiones.
+>[!NOTE]
+>
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. En esta página se muestran las páginas que describen cómo utilizar una tabla de destinatarios personalizada.
+>
+>[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
-Si este método de extensión ofrece buena flexibilidad para ampliar una tabla, no permite reducir el número de campos o vínculos que contiene. El uso de una tabla no estándar o &quot;tabla de destinatarios externa&quot; permite una mayor flexibilidad, pero requiere ciertas precauciones al implementarla.
+## Uso de una tabla de destinatarios personalizada en la documentación de Campaign v8 {#v8-documentation}
 
-Esta funcionalidad permite a Adobe Campaign procesar datos de una base de datos externa: estos datos se utilizan como un conjunto de perfiles para las entregas. La implementación de este proceso implica varias precisiones que pueden ser relevantes según las necesidades del cliente. Por ejemplo:
-
-* No hay flujo de actualización desde y hacia la base de datos de Adobe Campaign: los datos de esta tabla se pueden actualizar directamente a través del motor de base de datos que la aloja.
-* No hay cambios en los procesos que operan en la base de datos existente.
-* Uso de una base de datos de perfiles con una estructura no estándar: posibilidad de enviar a perfiles guardados en varias tablas con varias estructuras, con una sola instancia.
-* No se requieren cambios ni mantenimiento al actualizar la base de datos de Adobe Campaign.
-* La tabla de destinatarios integrada no es útil si no necesita la mayoría de los campos de tabla o si la plantilla de base de datos no está centrada en los destinatarios.
-* Para ser eficaz, se necesita una tabla con pocos campos si tiene un número significativo de perfiles. La tabla de destinatarios integrada tiene demasiados campos para este caso específico.
-
-En esta sección se describen los puntos clave que permiten asignar tablas existentes en Adobe Campaign y la configuración que se debe aplicar para ejecutar envíos basados en cualquier tabla. Por último, se describe cómo proporcionar a los usuarios interfaces de consulta tan prácticas como las disponibles con la tabla de destinatarios integrada. Para comprender el material presentado en esta sección, se requiere un buen conocimiento de los principios de diseño de pantalla y esquema.
-
-## Recomendaciones y limitaciones {#recommendations-and-limitations}
-
-El uso de una tabla de destinatarios personalizada tiene las siguientes limitaciones:
-
-* Adobe Campaign no admite varios esquemas de destinatarios, conocidos como esquemas de segmentación, vinculados a los mismos esquemas de &quot;broadlog&quot; o de &quot;log&quot; de seguimiento. De lo contrario, esto puede provocar anomalías en la reconciliación de datos posteriormente.
-
-  El gráfico siguiente detalla la estructura relacional necesaria para cada esquema de destinatario personalizado:
-  ![](assets/custom_recipient_limitation.png)
-
-  Recomendamos:
-
-  * Dedicando los esquemas **[!UICONTROL nms:BroadLogRcp]** y **[!UICONTROL nms:TrackingLogRcp]** a **[!UICONTROL nms:Recipientschema]** de forma predeterminada. Estas dos tablas de registro no deben vincularse a ninguna tabla de destinatarios personalizada adicional.
-  * Definición de esquemas de &quot;broadlog&quot; y de &quot;log&quot; de seguimiento personalizados específicos para cada nuevo esquema de destinatario personalizado. Esto se puede hacer automáticamente al configurar la asignación de destino, consulte [Asignación de destino](../../configuration/using/target-mapping.md).
-
-* No puede usar el estándar **[!UICONTROL Services and Subscriptions]** ofrecido en el producto.
-
-  Esto significa que la operación general detallada en [esta sección](../../delivery/using/managing-subscriptions.md) no es aplicable.
-
-* El vínculo con la tabla **[!UICONTROL visitor]** no funciona.
-
-  Por lo tanto, para utilizar el módulo **[!UICONTROL Social Marketing]** debe configurar el paso de almacenamiento para hacer referencia a la tabla correcta.
-
-  Del mismo modo, cuando se utilizan funciones de referencia, se debe adaptar la plantilla de transferencia de mensajes inicial estándar.
-
-* No puede añadir perfiles manualmente a una lista.
-
-  Por lo tanto, el procedimiento detallado en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/create-audiences){target="_blank"} (Documentación de Campaign v8) no es aplicable sin una configuración adicional.
-
-  >[!NOTE]
-  >
-  >Puede seguir creando listas de destinatarios mediante flujos de trabajo. Para obtener más información, consulte [Creación de una lista de perfiles con un flujo de trabajo](../../configuration/using/creating-a-profile-list-with-a-workflow.md).
-
-También recomendamos comprobar los valores predeterminados utilizados en las diferentes configuraciones predeterminadas: según las funcionalidades utilizadas, se deben llevar a cabo varias adaptaciones.
-
-Por ejemplo:
-
-* Deben redesarrollarse ciertos informes estándar, en particular los ofrecidos por **Interaction** y **Mobile Applications**. Consulte la sección [Administración de informes](../../configuration/using/managing-reports.md).
-* Las configuraciones predeterminadas para determinadas actividades de flujo de trabajo hacen referencia a la tabla de destinatarios estándar (**[!UICONTROL nms:recipient]**): estas configuraciones deben cambiarse cuando se utilizan para una tabla de destinatarios externa. Consulte la sección [Administración de flujos de trabajo](../../configuration/using/managing-workflows.md).
-* Se debe adaptar el bloque personalizado estándar **[!UICONTROL Unsubscription link]**.
-* Se debe modificar la asignación de destino de las plantillas de envío estándar.
-* Los formularios V4 no son compatibles para su uso con una tabla de destinatarios externa: debe utilizar aplicaciones web.
+* [Usar una tabla de destinatarios personalizada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentación de Campaign v8): principios, beneficios, recomendaciones y limitaciones.
+* [Características del esquema](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentación de Campaign v8): los esquemas necesarios para una tabla de destinatarios personalizada.
+* [Asignación de destino](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8): cree los esquemas vinculados a la tabla personalizada y a la asignación de destino.
+* [Configuración de la interfaz](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentación de Campaign v8): configure la consola para que funcione con la tabla personalizada.
+* [Direcciones semilla](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (documentación de Campaign v8): utilice direcciones semilla con una tabla personalizada.
+* [Crear filtros](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (documentación de Campaign v8): cree filtros predefinidos para la tabla personalizada.
+* [Crear una lista de perfiles con un flujo de trabajo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (documentación de Campaign v8): cree listas con un flujo de trabajo de segmentación.
+* [Administrar flujos de trabajo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (documentación de Campaign v8): base sus flujos de trabajo en la tabla personalizada.
+* [Administrar informes](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (documentación de Campaign v8): adapte los informes que dependen de la tabla de destinatarios predeterminada.

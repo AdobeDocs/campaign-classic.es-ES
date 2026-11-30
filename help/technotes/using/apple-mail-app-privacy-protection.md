@@ -41,10 +41,10 @@ topic_v2:
     internal-label: Administration
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 59d78c785d8984861fd537c2f64f82a7d2d77fbf
+source-git-commit: fb39324f398389f3fc5709856f4aee31d460e8f0
 workflow-type: tm+mt
-source-wordcount: '2150'
-ht-degree: 1%
+source-wordcount: '2181'
+ht-degree: 2%
 ---
 # Protección de privacidad de correo en la aplicación Mail de Apple
 
@@ -95,7 +95,7 @@ Para recopilar datos de Adobe Campaign, puede utilizar informes predeterminados 
 
 * Informe **[!UICONTROL Operating Systems]**
 
-  Para identificar la proporción de visitantes por sistema operativo y por versión, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (Documentación de Campaign v8).
+  Para identificar la proporción de visitantes por sistema operativo y por versión, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#operating-systems){target="_blank"} (documentación de Campaign v8).
 
   Puede ver el desglose de visitantes por sistema operativo en relación con la cantidad total de visitantes.
 
@@ -107,7 +107,7 @@ Para recopilar datos de Adobe Campaign, puede utilizar informes predeterminados 
 
 * Informe **[!UICONTROL Breakdown of opens]**
 
-  Para identificar la proporción de correos electrónicos abiertos por sistema operativo, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (Documentación de Campaign v8).
+  Para identificar la proporción de correos electrónicos abiertos por sistema operativo, utilice este informe. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#breakdown-of-opens){target="_blank"} (documentación de Campaign v8).
 
   ![](../../reporting/using/assets/dlv_useragent_report.png)
 
@@ -172,7 +172,7 @@ Este ejemplo muestra una implementación personalizada en un solo flujo de traba
 >
 >Le recomendamos encarecidamente que pruebe y valide este paquete en un entorno que no sea de producción.
 
-Descargue el [paquete de ejemplo](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instálelo. [Más información](../../platform/using/working-with-data-packages.md#importing-packages).
+Descargue el [paquete de ejemplo](assets/PKG_Search_workflows_using_Opens_in_queries_V1.xml) e instálelo. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/packages#import-packages){target="_blank"} (documentación de Campaign v8).
 
 Una vez instalado el paquete, puede acceder al flujo de trabajo desde la carpeta que contiene los flujos de trabajo técnicos listos para usar en su instancia:
 
@@ -369,11 +369,11 @@ Por todos estos motivos, le recomendamos encarecidamente que exporte estos datos
 
 #### ¿Cómo se pueden conservar los datos de seguimiento?
 
-Para conservar los datos de seguimiento, debe exportarlos de Adobe Campaign a su sistema de información. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import){target="_blank"} (Documentación de Campaign v8).
+Para conservar los datos de seguimiento, debe exportarlos de Adobe Campaign a su sistema de información. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
 
 >[!IMPORTANT]
 >
->El siguiente ejemplo se centra en el esquema predeterminado `nms:Recipient`, que es el esquema de perfil predeterminado. Si utiliza asignaciones de destino personalizadas adicionales que se adjuntan a perfiles personalizados, le recomendamos que amplíe esta estrategia de exportación a todas las tablas de registros personalizados. [Más información](../../configuration/using/target-mapping.md).
+>El siguiente ejemplo se centra en el esquema predeterminado `nms:Recipient`, que es el esquema de perfil predeterminado. Si utiliza asignaciones de destino personalizadas adicionales que se adjuntan a perfiles personalizados, le recomendamos que amplíe esta estrategia de exportación a todas las tablas de registros personalizados. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8).
 
 ##### Principio
 
