@@ -61,10 +61,10 @@ Tómese el tiempo necesario para ver la [Lista de control de seguridad y privaci
 
 Los siguientes temas de privacidad son comunes en las versiones 7 y 8 de Campaign. Están documentados en la documentación de Campaign v8:
 
-* [Administración de privacidad](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulaciones (RGPD, CCPA, PDPA, LGPD, CASL, VCDPA y CPA), derecho de acceso y derecho al olvido, administración de consentimiento, retención de datos y administración de derechos.
-* [Datos personales y personalidades](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: las funciones de controlador de datos, procesador de datos y sujeto de datos.
-* [Exclusión para la venta de información personal (CCPA)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: almacene y rastree la exclusión para la venta de datos personales.
-* [Funcionalidades de seguimiento](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, seguimiento de mensajes y seguimiento web.
+* [Administración de privacidad](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/privacy/security#privacy-management){target="_blank"}: regulaciones (RGPD, CCPA, PDPA, LGPD, CASL, VCDPA y CPA), derecho de acceso y derecho al olvido, administración de consentimiento, retención de datos y administración de derechos.
+* [Datos personales y personalidades](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/privacy/security#personal-data){target="_blank"}: las funciones de controlador de datos, procesador de datos y sujeto de datos.
+* [Exclusión para la venta de información personal (CCPA)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/privacy/privacy-ccpa){target="_blank"}: almacene y rastree la exclusión para la venta de datos personales.
+* [Funcionalidades de seguimiento](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/privacy/security#tracking-capabilities){target="_blank"}: cookies, seguimiento de mensajes y seguimiento web.
 
 ## Privacidad en Campaign v7 {#v7-documentation}
 
