@@ -46,7 +46,7 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '1846'
-ht-degree: 95%
+ht-degree: 97%
 ---
 # Funciones obsoletas y eliminadas {#deprecated-and-removed-features}
 
@@ -86,7 +86,7 @@ Se aconseja a los clientes que comprueben si utilizan la función o la funcional
 </tr>
 <tr>
  <td>SDK heredado de Campaign (Neolane)</td>
- <td><p>El SDK de Campaign (Neolane) para aplicaciones móviles ha quedado obsoleto. También puede utilizar el SDK móvil de Adobe Experience Platform configurando la extensión de Adobe Campaign en la interfaz de usuario de recopilación de datos. Adobe Experience Platform Mobile SDK ayuda a impulsar las soluciones y los servicios de Adobe CX Enterprise en sus aplicaciones móviles. La configuración de los SDK se administra mediante la interfaz de usuario de recopilación de datos para lograr una configuración flexible e integraciones ampliables basadas en reglas. Obtenga información sobre cómo configurar el canal de la aplicación móvil en la <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/push/push-settings">documentación de Campaign v8</a>.</p>
+ <td><p>El SDK de Campaign (Neolane) para aplicaciones móviles ha quedado obsoleto. También puede utilizar el SDK móvil de Adobe Experience Platform configurando la extensión de Adobe Campaign en la interfaz de usuario de recopilación de datos. El SDK móvil de Adobe Experience Platform impulsa las soluciones y los servicios de Adobe CX Enterprise en sus aplicaciones móviles. La configuración de los SDK se administra mediante la interfaz de usuario de recopilación de datos para lograr una configuración flexible e integraciones ampliables basadas en reglas. Obtenga información sobre cómo configurar el canal de la aplicación móvil en la <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/push/push-settings">documentación de Campaign v8</a>.</p>
 </td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@ Esta sección enumera las funciones y capacidades que se han eliminado de Campai
   <tr>
   <td>Autenticación OAuth (OAuth y JWT)<br></td>
   <td><p> La autenticación de la integración de los activadores, basada originalmente en la configuración de autenticación OAUTH para acceder a la canalización, ahora se ha cambiado y se ha movido a Adobe I/O. Este modo de autenticación había quedado obsoleto con la versión 20.3 de Campaign.<p>
-  <p>Si utilizaba la integración de Déclencheur, aprenda a adaptar la implementación <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">en esta página</a> (documentación de Campaign v8).</p> 
+  <p>Si utilizaba la integración de Déclencheur, aprenda a adaptar la implementación <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">en esta página</a> (documentación de Campaign v8).</p> 
   <p>Para obtener más información sobre la depreciación de la autenticación OAuth, consulte esta <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">página</a>.</p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
@@ -143,7 +143,7 @@ Esta sección enumera las funciones y capacidades que se han eliminado de Campai
   </tr>
   <tr>
   <td>Dominio de Demdex<br></td>
-  <td><p> A partir de la versión 21.1.3 de Campaign, el dominio demdex utilizado para importar y exportar audiencias a Adobe CX Enterprise ya no está disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Más información</a> (documentación de Campaign v8)</p> 
+  <td><p> A partir de la versión 21.1.3 de Campaign, el dominio de demdex utilizado para importar y exportar públicos a Adobe CX Enterprise ya no está disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Más información</a> (documentación de Campaign v8)</p> 
   </td>
   </tr>
    <tr> 

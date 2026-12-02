@@ -41,19 +41,19 @@ topic_v2:
 source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
 workflow-type: tm+mt
 source-wordcount: '921'
-ht-degree: 52%
+ht-degree: 83%
 ---
 # Introducción a las integraciones de Adobe Campaign {#about-campaign-integrations}
 
-[!DNL Adobe CX Enterprise] es un conjunto completo de soluciones integradas óptimas en una plataforma de datos común con un conjunto común de aplicaciones y soluciones potentes.
+[!DNL Adobe CX Enterprise] es un conjunto completo de las mejores soluciones integradas en una plataforma de datos común con un conjunto común de potentes soluciones y aplicaciones.
 
-Obtenga más información acerca de las integraciones funcionales disponibles entre Adobe Campaign y las soluciones [!DNL CX Enterprise] en [esta página](https://experienceleague.adobe.com/es/docs/core-services/interface/administration/integrations){_blank}.
+Obtenga más información sobre las integraciones funcionales disponibles entre Adobe Campaign y las soluciones de [!DNL CX Enterprise] en [esta página](https://experienceleague.adobe.com/es/docs/core-services/interface/administration/integrations){_blank}.
 
 La lista completa de soluciones y servicios de aplicaciones de Adobe que se pueden integrar con Adobe Campaign, así como la documentación asociada, está disponible en [esta sección](#experience-cloud-integrations).
 
 >[!NOTE]
 >
->Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre cómo conectar Campaign con las soluciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target=_blank}.
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre cómo integrar Campaign con sus soluciones, consulte la documentación de [Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target=_blank}.
 >
 >[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/integration){target="_blank"}
 
@@ -64,19 +64,19 @@ La lista completa de soluciones y servicios de aplicaciones de Adobe que se pued
 
 ## Vinculación de soluciones {#working-with-experience-cloud-solutions}
 
-Se pueden vincular varias soluciones a [!DNL CX Enterprise]. La **organización** es la entidad del cliente que permite a un administrador configurar grupos y usuarios, así como para controlar el inicio de sesión único (SSO) en [!DNL CX Enterprise]. La organización funciona como una empresa de inicio de sesión que abarca todos los productos y soluciones de [!DNL CX Enterprise]. Generalmente, la organización es el nombre de la empresa. Sin embargo, una empresa puede tener muchas organizaciones.
+Se pueden vincular varias soluciones a [!DNL CX Enterprise]. La **organización** es la entidad del cliente que permite a un administrador configurar grupos y usuarios y controlar el inicio de sesión único (SSO) en [!DNL CX Enterprise]. La organización funciona como una empresa de inicio de sesión que abarca todos los productos y soluciones de [!DNL CX Enterprise]. Generalmente, la organización es el nombre de la empresa. Sin embargo, una empresa puede tener muchas organizaciones.
 
-La administración de la organización y la vinculación de cuentas de [!DNL CX Enterprise] se detallan en el [portal de ayuda de Adobe Experience Cloud](https://experienceleague.adobe.com/es/docs/core-services/interface/administration/organizations){_blank}.
+La administración de la organización y la vinculación de cuentas [!DNL CX Enterprise] se describen detalladamente en el portal de ayuda de [Adobe Experience Cloud](https://experienceleague.adobe.com/es/docs/core-services/interface/administration/organizations){_blank}.
 
 ## Administración de cookies e identidades {#id-and-cookies}
 
-Al instalar Adobe Campaign o integrar una instalación existente con [!DNL CX Enterprise], el [servicio de identidad de Adobe Experience Cloud](https://experienceleague.adobe.com/es/docs/id-service/using/home){_blank} está habilitado. Este servicio reemplaza la cookie permanente que utiliza principalmente Adobe Campaign para las funciones de seguimiento.
+Al instalar Adobe Campaign o al integrar una instalación existente con [!DNL CX Enterprise], se activa el [Servicio de identidad de Adobe Experience Cloud](https://experienceleague.adobe.com/es/docs/id-service/using/home){_blank}. Este servicio reemplaza la cookie permanente que utiliza principalmente Adobe Campaign para las funciones de seguimiento.
 
-El servicio de identidad de Adobe Experience Cloud (servicio de ID) ofrece un identificador universal y persistente que identifica a los visitantes en todas las soluciones de [!DNL CX Enterprise].
+El Servicio de identidad de Adobe Experience Cloud (servicio de ID) proporciona un ID universal y persistente que identifica a sus visitantes en todas las soluciones en el [!DNL CX Enterprise].
 
 Se asigna un ID de visitante único a los destinatarios que generen registros de seguimiento. Esta ID se guarda en el campo **[!UICONTROL Requester UUID (@sourceID)]** de la tabla **[!UICONTROL nms:trackingLogRcp]**. **Por lo tanto, ya no se pueden utilizar los datos de seguimiento de los destinatarios existentes antes de implementar el servicio de ID de visitante**.
 
-Las otras [!DNL CX Enterprise] soluciones reconocen entonces el ID con el mismo CNAME. [Más información](https://experienceleague.adobe.com/es/docs/id-service/using/reference/analytics-reference/cname){_blank}.
+A partir de ese momento, el ID será reconocido por las demás soluciones de [!DNL CX Enterprise] que tengan el mismo CNAME. [Más información](https://experienceleague.adobe.com/es/docs/id-service/using/reference/analytics-reference/cname){_blank}.
 
 ## Integraciones de [!DNL CX Enterprise] {#experience-cloud-integrations}
 
@@ -104,11 +104,11 @@ Estas integraciones son comunes en las versiones 7 y 8 de Campaign. Solo se docu
   </tr> 
   <tr> 
    <td> <strong>Adobe Audience Manager</strong><br /> </td> 
-   <td> Configure esta integración para compartir audiencias entre las soluciones de CX Enterprise y las aplicaciones que use.<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Obtenga más información</a> sobre las integraciones de Adobe Campaign y Adobe Audience Manager. Consulte también <a href="other-v7-specificities.md#audience-sharing">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure esta integración para compartir segmentaciones de público entre las soluciones CX Enterprise y las aplicaciones que utilice.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/shared-audiences" target="_blank">Obtenga más información</a> sobre las integraciones de Adobe Campaign y Adobe Audience Manager. Consulte también <a href="other-v7-specificities.md#audience-sharing">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Recursos</strong><br /> </td> 
-   <td> Configure esta integración para insertar activos de su biblioteca CX Enterprise en correos electrónicos y páginas de aterrizaje creadas en Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Más información</a> sobre la integración de Adobe Campaign con Assets. Consulte también <a href="other-v7-specificities.md#assets">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure esta integración para insertar recursos de su biblioteca de CX Enterprise en los correos electrónicos y las páginas de destino creadas en Adobe Campaign.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets" target="_blank">Más información</a> sobre la integración de Adobe Campaign con Assets. Consulte también <a href="other-v7-specificities.md#assets">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>AEM Assets</strong><br /> </td> 
@@ -116,7 +116,7 @@ Estas integraciones son comunes en las versiones 7 y 8 de Campaign. Solo se docu
   </tr> 
   <tr> 
    <td> <strong>Activadores de Experience Cloud</strong><br /> </td> 
-   <td> Configure la integración entre los <strong>Activadores de Adobe Experience Cloud</strong> y Adobe Campaign para enviar mensajes de correo electrónico personalizados a sus clientes como reacción ante comportamientos específicos que se rastrean en el sitio web de Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con los activadores de Experience Cloud. Consulte también <a href="other-v7-specificities.md#triggers">detalles locales e híbridos</a>.</p><br /> </td> 
+   <td> Configure la integración entre los <strong>Activadores de Adobe Experience Cloud</strong> y Adobe Campaign para enviar mensajes de correo electrónico personalizados a sus clientes como reacción ante comportamientos específicos que se rastrean en el sitio web de Adobe Analytics.<br /> <p><a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">Obtenga más información</a> sobre la integración de Adobe Campaign con los activadores de Experience Cloud. Consulte también <a href="other-v7-specificities.md#triggers">detalles locales e híbridos</a>.</p><br /> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -137,7 +137,7 @@ Estas integraciones son comunes en las versiones 7 y 8 de Campaign. Solo se docu
   </tr> 
   <tr> 
    <td> <strong>Sistema de administración de identidades (IMS) de Adobe, Adobe ID</strong><br /> </td> 
-   <td> Configure Adobe IMS para que se conecte a Adobe Campaign con el mismo Adobe ID que para las otras soluciones de CX Enterprise.<br /> Se debe usar un Adobe ID para iniciar sesión con el fin de utilizar ciertas funcionalidades vinculadas a las integraciones de CX Enterprise.<br /> <p><a href="../../integrations/using/about-adobe-id.md">Obtenga más información</a> sobre la implementación de la Adobe ID con Adobe Campaign.</p><br /> </td> 
+   <td> Configure Adobe IMS para conectarse a Adobe Campaign con el mismo Adobe ID que para las demás soluciones de CX Enterprise.<br /> Debe utilizar un Adobe ID para iniciar sesión con el objetivo de utilizar determinadas funcionalidades vinculadas a las integraciones de CX Enterprise.<br /> <p><a href="../../integrations/using/about-adobe-id.md">Obtenga más información</a> sobre la implementación de la Adobe ID con Adobe Campaign.</p><br /> </td> 
   </tr> 
   <tr> 
    <td> <strong>Conector de Adobe Analytics</strong><br /> </td> 
