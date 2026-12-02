@@ -19,7 +19,7 @@ subfeature_v2:
   - id: d3b34fea-a110-482f-adb2-aae8d686bac8
     internal-label: Transactional messaging
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '606'
 ht-degree: 100%
 ---
@@ -82,7 +82,7 @@ Una vez que haya diseñado y publicado la plantilla de mensaje transaccional, si
 
 1. Cuando el sistema de información externa genera el evento, los datos relevantes se envían a Campaign mediante los métodos **PushEvent** y **PushEvents**. Consulte [Recopilación de eventos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/real-time/event/event-processing#event-collection){target="_blank"} (documentación de Campaign v8).
 1. El evento está vinculado a la plantilla de mensaje adecuada. Consulte [Enrutamiento hacia una plantilla](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/real-time/event/event-processing#event-to-template){target="_blank"} (documentación de Campaign v8).
-1. Una vez finalizada la fase de enriquecimiento, se realiza la entrega. Consulte [Ejecución del envío](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/real-time/event/delivery-execution){target="_blank"} (documentación de Campaign v8). Cada destinatario objetivo recibe un mensaje personalizado.
+1. Una vez finalizada la fase de enriquecimiento, se efectúa el envío. Consulte [Ejecución del envío](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/real-time/event/delivery-execution){target="_blank"} (documentación de Campaign v8). Cada destinatario objetivo recibe un mensaje personalizado.
 
 ## Temas relacionados {#related-topics}
 

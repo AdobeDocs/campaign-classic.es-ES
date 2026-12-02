@@ -34,9 +34,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '282'
-ht-degree: 47%
+ht-degree: 100%
 ---
 # Introducción a los permisos{#access-management}
 
@@ -48,10 +48,10 @@ Adobe Campaign le permite definir y administrar los derechos asignados a los dis
 
 >[!NOTE]
 >
->Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre los permisos y cómo definirlos en carpetas, consulte la documentación de Campaign v8:
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre los permisos y cómo definirlos en las carpetas, consulte la documentación de Campaign v8:
 >
 >* [Introducción a los permisos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}
->* [Agregar permisos en carpetas](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/folder-permissions){target="_blank"}
+>* [Añadir permisos en carpetas](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/folder-permissions){target="_blank"}
 >
 >[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}
 
@@ -61,12 +61,12 @@ Adobe Campaign le permite definir y administrar los derechos asignados a los dis
 >
 >A partir de la version 7.3.1 de Campaign Classic, todos los operadores deben utilizar el [sistema de administración de identidades (IMS) de Adobe](https://helpx.adobe.com/es/enterprise/using/identity.html){target="_blank"} para conectarse a Campaign.
 >
->La autenticación nativa con inicio de sesión/contraseña sigue estando disponible en Campaign v7. Sin embargo, para reforzar la seguridad y el proceso de autenticación, Adobe Campaign recomienda migrar todos los operadores existentes de la autenticación nativa a Adobe IMS. Tenga en cuenta que en Campaign v8 no se permite la conexión con una autenticación nativa.
+>La autenticación nativa con inicio de sesión/contraseña sigue estando disponible en Campaign v7. Sin embargo, para reforzar la seguridad y el proceso de autenticación, Adobe Campaign recomienda migrar todos los operadores existentes de la autenticación nativa a Adobe IMS. Tenga en cuenta que en la versión 8 de Campaign no se permite la conexión con una autenticación nativa.
 
-* Para migrar los operadores, consulte [Migrar usuarios a IMS](../../technotes/using/migrate-users-to-ims.md).
+* Para migrar a sus operadores, consulte [Migrar usuarios a IMS](../../technotes/using/migrate-users-to-ims.md).
 * Para migrar el modo de autenticación de los usuarios finales, consulte [Migrar el modo de autenticación de usuario final](../../technotes/using/ac-ims.md).
 
-Después de esta migración, los permisos se administran con Adobe IMS. Obtenga información sobre cómo configurarlos en la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
+Después de esta migración, los permisos se administran con Adobe IMS. Descubra cómo configurarlos en la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"}.
 
 
 <!--

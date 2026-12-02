@@ -11,7 +11,7 @@ nudge: false
 source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
 workflow-type: tm+mt
 source-wordcount: '1217'
-ht-degree: 96%
+ht-degree: 99%
 ---
 
 # Documentación de Adobe Campaign Classic v7 {#using}
@@ -170,7 +170,7 @@ ht-degree: 96%
     + [Duplicación de entornos](production/using/duplicating-environments.md)
     + [Flujo de trabajo para limpieza de bases de datos](production/using/database-cleanup-workflow.md)
   + Actualización de Adobe Campaign {#updating-adobe-campaign}
-    + [Actualización de Campaign](production/using/introduction.md)
+    + [Acerca de la actualización de Campaign](production/using/introduction.md)
     + [Realización de una actualización de compilación](production/using/build-upgrade.md)
     + [Procedimiento de actualización (local)](production/using/upgrading.md)
     + [Cambio a Unicode](production/using/switching-to-unicode.md)
@@ -291,7 +291,7 @@ ht-degree: 96%
   + Prueba A/B {#a-b-testing}
     + [Introducción a las pruebas A/B](delivery/using/get-started-a-b-testing.md)
     + [Configuración de las pruebas A/B](delivery/using/configuring-a-b-testing.md)
-    + Ejemplo de uso {#use-case}
+    + Caso de uso {#use-case}
       + [Acerca de este caso de uso](delivery/using/a-b-testing-use-case.md)
       + [Crear un flujo de trabajo de segmentación](delivery/using/a-b-testing-uc-targeting-workflow.md)
       + [Configuración de muestras de población](delivery/using/a-b-testing-uc-population-samples.md)
@@ -334,7 +334,7 @@ ht-degree: 96%
     + [Configuraciones adicionales](message-center/using/additional-configurations.md)
   + Plantillas de mensaje {#message-templates}
     + [Prueba de plantillas de mensajes](message-center/using/testing-message-templates.md)
-  + [Ejemplo de uso](message-center/using/transactional-email-with-attachments.md)
+  + [Caso de uso](message-center/using/transactional-email-with-attachments.md)
 + Administración de ofertas {#managing-offers}
   + Introducción a la interacción {#interaction-overview}
     + [Interacción y gestión de ofertas](interaction/using/interaction-and-offer-management.md)
@@ -369,7 +369,7 @@ ht-degree: 96%
     + [Configuración del acceso al informe](reporting/using/configuring-access-to-the-report.md)
     + [Acciones sobre los informes](reporting/using/actions-on-reports.md)
   + [Diseño de informes con cubos](reporting/using/ac-cubes.md)
-+ Integrar con [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
++ Integración con [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Introducción a las integraciones de Campaign](integrations/using/about-campaign-integrations.md)
   + [Creación de la cuenta técnica de Adobe](integrations/using/oauth-technical-account.md)
   + Fuentes y destinos de Adobe Experience Platform {#aep-sources-destinations}

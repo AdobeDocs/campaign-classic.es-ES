@@ -29,9 +29,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '612'
-ht-degree: 91%
+ht-degree: 100%
 ---
 # Configuraciones adicionales {#mc-additional-configurations}
 
@@ -39,7 +39,7 @@ Esta página cubre configuraciones adicionales para la mensajería transaccional
 
 >[!NOTE]
 >
->Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre la depuración de eventos de mensajería transaccional y los flujos de trabajo técnicos, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/transactional-msg-settings){target=_blank}.
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para obtener más información sobre la purga de eventos de mensajería transaccional y los flujos de trabajo técnicos, consulte la documentación de [Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/transactional-msg-settings){target=_blank}.
 >
 >[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/transactional-msg-settings){target="_blank"}
 

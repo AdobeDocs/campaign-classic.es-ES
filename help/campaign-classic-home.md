@@ -33,11 +33,11 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '934'
-ht-degree: 39%
+ht-degree: 97%
 ---
 # Documentación de Campaign Classic v7 {#campaign-classic-documentation}
 
-Esta documentación cubre Campaign Classic v7 para **implementaciones locales e híbridas**: instalación, configuración, actualizaciones, operaciones y las funciones específicas de v7. Si su instancia está alojada en Adobe (Managed Cloud Services), consulte la [Documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/campaign-home){target="_blank"}. El contenido que documenta Campaign v8 de la misma manera ya no se duplica aquí: consulte [De la v7 a la v8](#from-v7-to-v8).
+Esta documentación cubre Campaign Classic v7 para implementaciones **locales e híbridas**: instalación, configuración, actualizaciones, operaciones y las funciones específicas de v7. Si su instancia está alojada en Adobe (Managed Cloud Services), consulte la [Documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/campaign-home){target="_blank"}. El contenido que documenta Campaign v8 de la misma manera ya no se duplica aquí: consulte [De la v7 a la v8](#from-v7-to-v8).
 
 <!--![](platform/using/assets/do-not-localize/banner_acc_doc.jpg) -->
 
@@ -48,7 +48,7 @@ Echa un vistazo a las mejoras más recientes del producto y la documentación de
 >[!BEGINTABS]
 
 
->[!TAB ¡La versión de octubre de 2026 está activa!]
+>[!TAB ¡Ya está aquí la versión de octubre de 2026!]
 
 La versión 7.4.5 de Campaign Classic de octubre de 2026 (compilación 9420) ofrece correcciones para la cuenta externa de Analytics, los envíos atascados en el estado pendiente de personalización, el uso de CPU del servidor, los errores intermitentes de actualización del modelo de datos, el error de comprobación de correo no deseado en la creación de envíos y la cuarentena de los rechazos leves recurrentes.
 
@@ -99,35 +99,35 @@ Para reforzar la seguridad y el proceso de autenticación, Adobe Campaign recomi
     <td>
       <img src="assets/do-not-localize/icon-configure.svg" width="35px">
       <br/>
-      <strong>Administradores</strong><br/><a href="production/using/architecture-and-open-ports.md">Principios de arquitectura</a> - <a href="production/using/syslogd-port-and-security-zones.md">Configurar Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">Conectarse a Campaign</a> - <a href="installation/using/external-accounts.md">Conectarse a sistemas externos</a> - <a href="platform/using/access-management.md">Permisos</a> - <a href="platform/using/privacy-management.md">Privacidad y consentimiento</a> - <a href="production/using/build-upgrade.md">Realizando una actualización de compilación</a> - <a href="delivery/using/about-deliverability.md">Capacidad de entrega</a>
+      <strong>Administradores</strong><br/><a href="production/using/architecture-and-open-ports.md">Principios de arquitectura</a> - <a href="production/using/syslogd-port-and-security-zones.md">Configurar Campaign</a> - <a href="platform/using/launching-adobe-campaign.md">Conectarse a Campaign</a> - <a href="installation/using/external-accounts.md">Conectarse a sistemas externos</a> - <a href="platform/using/access-management.md">Permisos</a> - <a href="platform/using/privacy-management.md">Privacidad y consentimiento</a> - <a href="production/using/build-upgrade.md">Realizando una actualización de compilación</a> - <a href="delivery/using/about-deliverability.md">Entregabilidad</a>
     </td>
     <td>
       <img src="assets/do-not-localize/icon-send.svg" width="35px">
       <br/>
-      <strong>Especialistas en marketing</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">Interfaz de usuario</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import" target="_blank">Importar y exportar datos</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">Crear listas</a> (documentación de Campaign v8) - <a href="delivery/using/about-services-and-subscriptions.md">Servicios y suscripciones</a> - <a href="delivery/using/communication-channels.md">Canales de comunicación</a> - <a href="delivery/using/about-personalization.md">Personalization</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message" target="_blank">Enviar pruebas</a> (documentación de Campaign v8) - <a href="delivery/using/get-started-a-b-testing.md">Pruebas A/B</a> - <a href="message-center/using/about-transactional-messaging.md">Transaccional mensajería</a> - <a href="interaction/using/interaction-and-offer-management.md">Interacción y administración de ofertas</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">Automatización con flujos de trabajo</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=es" target="_blank">Campaña de marketing</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">Seguimiento de mensajes</a> (documentación de Campaign v8) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">Creación de informes</a> (documentación de Campaign v8)
+      <strong>Profesionales del marketing</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui" target="_blank">Interfaz de usuario</a> (Documentación dela versión 8 de Campaign) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import" target="_blank">Importación y exportación de datos</a> (Documentación de la versión 8 de Campaign) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/create-audiences" target="_blank">Creación de listas</a> (Documentación de la versión 8 de Campaign) - <a href="delivery/using/about-services-and-subscriptions.md">Servicios y suscripciones</a> - <a href="delivery/using/communication-channels.md">Canales de comunicación</a> - <a href="delivery/using/about-personalization.md">Personalización</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message" target="_blank">Envío de pruebas</a> (Documentación de la versión 8 de Campaign) - <a href="delivery/using/get-started-a-b-testing.md">Pruebas A/B</a> - <a href="message-center/using/about-transactional-messaging.md">Mensajería transaccional</a> - <a href="interaction/using/interaction-and-offer-management.md">Gestión de ofertas e interacciones</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows" target="_blank">Automatización mediante flujos de trabajo</a> (Documentación de la versión 8 de Campaign) - <a href="https://experienceleague.adobe.com/docs/campaign/automation/campaign-orchestration/set-up-campaigns.html?lang=es" target="_blank">Campaña de marketing</a> - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/tracking/tracking" target="_blank">Seguimiento de mensajes</a> (Documentación de la versión 8 de Campaign) - <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting" target="_blank">Creación de informes</a> (Documentación de la versión 8 de Campaign)
     </td>
     <td>
       <img src="assets/do-not-localize/icon-dev.svg" width="35px">
       <br/>
-      <strong>Desarrolladores</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/datamodel" target="_blank">Descripción del modelo de datos</a> (documentación de Campaign v8) - <a href="configuration/using/about-schema-reference.md">Estructura del esquema</a> - <a href="configuration/using/editing-forms.md">Formularios de entrada</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/es/tools/campaign-api" target="_blank">Documentación de referencia de JSAPI</a> - <a href="configuration/using/about-custom-recipient-table.md">Tabla de destinatarios personalizada</a>
+      <strong>Desarrolladores</strong><br/><a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/datamodel" target="_blank">Descripción del modelo de datos</a> (Documentación de la versión 8 de Campaign) - <a href="configuration/using/about-schema-reference.md">Estructura del esquema</a> - <a href="configuration/using/editing-forms.md">Formularios de entrada</a> - <a href="configuration/using/about-web-services.md">API</a> - <a href="https://experienceleague.adobe.com/es/tools/campaign-api" target="_blank">Documentación de referencia de JSAPI</a> - <a href="configuration/using/about-custom-recipient-table.md">Tabla de destinatarios personalizada</a>
     </td>
   </tr>
 </table>
 
-## De la versión 7 a la versión 8 {#from-v7-to-v8}
+## De v7 a v8 {#from-v7-to-v8}
 
 El contenido que se documenta en la documentación de Campaign v8 se ha eliminado de la documentación de Campaign v7. Utilice esta tabla para encontrarla.
 
 | Si usted está buscando... | Vaya a la documentación de Campaign v8 |
 | --- | --- |
-| La interfaz de usuario | [Descubra la interfaz de usuario](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
-| Perfiles, listas, importación y exportación | [Importar perfiles y datos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
+| La interfaz de usuario | [Descubrimiento de la interfaz de usuario](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/new/campaign-ui){target="_blank"} |
+| Perfiles, listas, importación y exportación | [Importar perfiles y datos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} |
 | Flujos de trabajo | [Acerca de los flujos de trabajo](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} |
 | Campañas de marketing | [Introducción a las campañas de marketing](https://experienceleague.adobe.com/es/docs/campaign/automation/campaign-orchestration/set-up-campaigns){target="_blank"} |
-| Creación y entrega de envíos | [Crear un mensaje](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
-| Informes integrados | [Introducción a los informes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
+| Creación y entrega de envíos | [Creación de un mensaje de texto](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/create-message){target="_blank"} |
+| Informes integrados | [Introducción a la creación de informes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/gs-reporting){target="_blank"} |
 | Permisos | [Introducción a los permisos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/permissions/gs-permissions){target="_blank"} |
-| Formularios de entrada | [Introducción a los formularios de entrada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
+| Formularios de entrada | [Introducción a los formularios web](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} |
 
 ## Recursos adicionales
 

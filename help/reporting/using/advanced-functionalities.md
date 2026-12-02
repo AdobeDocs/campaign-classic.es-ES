@@ -31,9 +31,9 @@ topic_v2:
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '616'
-ht-degree: 97%
+ht-degree: 100%
 ---
 # Funciones avanzadas{#advanced-functionalities}
 
@@ -59,7 +59,7 @@ Puede hacer referencia a los códigos JavaScript que se ejecutan del lado del cl
 
 Para ello:
 
-1. Edite las [propiedades del informe &#x200B;](../../reporting/using/properties-of-the-report.md) y haga clic en **[!UICONTROL Scripts]**.
+1. Edite las [propiedades del informe ](../../reporting/using/properties-of-the-report.md) y haga clic en **[!UICONTROL Scripts]**.
 1. Haga clic en **[!UICONTROL Add]** y seleccione la secuencia de comandos a la que desea hacer referencia.
 1. A continuación, seleccione el modo de ejecución.
 
@@ -67,7 +67,7 @@ Para ello:
 
    ![](assets/reporting_custom_js.png)
 
-Para la ejecución normal por parte del cliente, las secuencias de comandos a las que se hace referencia deben escribirse en JavaScript y ser compatibles con la mayoría de los exploradores comunes. Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} (documentación de Campaign v8).
+Para la ejecución normal por parte del cliente, las secuencias de comandos a las que se hace referencia deben escribirse en JavaScript y ser compatibles con la mayoría de los exploradores comunes. Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/web-forms-answers){target="_blank"} (documentación de la versión 8 de Campaign).
 
 ### Adición de una actividad de script {#script-activity}
 

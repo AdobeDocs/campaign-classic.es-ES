@@ -41,7 +41,7 @@ topic_v2:
 source-git-commit: 62ea0fc1f8ee3e06d1edb6b6f5fc412e6120a4fc
 workflow-type: tm+mt
 source-wordcount: '1202'
-ht-degree: 89%
+ht-degree: 99%
 ---
 # Administración de suscripciones{#managing-subscriptions}
 
@@ -66,7 +66,7 @@ Hay tres modos de suscripción/baja del servicio:
 
 >[!NOTE]
 >
->En [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (documentación de Campaign v8) se detalla un ejemplo para crear un formulario de suscripción con doble inclusión.
+>En [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/use-cases-web-forms#create-a-subscription--form-with-double-opt-in){target="_blank"} (documentación de Campaign v8) se detalla un ejemplo para crear un formulario de suscripción con inclusión doble.
 
 ## Creación de un servicio informativo {#creating-an-information-service}
 
@@ -156,17 +156,17 @@ Para registrar a los destinatarios en un servicio informativo, puede:
 * Suscribir automáticamente a un conjunto de destinatarios a este servicio. Puede obtener una lista de destinatarios a través de una operación de filtrado, un grupo, una carpeta, una importación o una selección directa usando el ratón. Para suscribir a estos destinatarios, haga clic con el botón derecho del ratón. Seleccione **[!UICONTROL Actions > Subscribe selection to a service...]**, el servicio correspondiente y ejecute la operación.
 * Importación de destinatarios y subscripción automática a un servicio informativo. Para ello, seleccione el servicio correspondiente en el último paso del asistente de importación.
 
-  Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
+  Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
 
 * Uso de un formulario web para que los destinatarios puedan suscribirse a un servicio.
 
-  Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (documentación de Campaign v8).
+  Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-applications/about-web-applications){target="_blank"} (documentación de la versión 8 de Campaign).
 
-* Creación de un flujo de trabajo de objetivos y uso de una casilla **[!UICONTROL Subscription service]**.
+* Creación de un flujo de trabajo de segmentación y uso de una casilla **[!UICONTROL Subscription service]**.
 
   ![](assets/s_ncs_user_subscribe_from_wf.png)
 
-  Los flujos de trabajo y cómo utilizarlos se detallan en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} (Documentación de Campaign v8).
+  En [esta sección](https://experienceleague.adobe.com/es/docs/campaign/automation/workflows/introduction/about-workflows){target="_blank"} (documentación de Campaign v8) se explica detalladamente en qué consisten los flujos de trabajo y cómo utilizarlos.
 
 ### Dar de baja a un destinatario de un servicio {#unsubscribing-a-recipient-from-a-service}
 
@@ -176,7 +176,7 @@ los envíos de correo electrónico deben contener, por ley, un vínculo para dar
 
 El vínculo predeterminado para darse de baja se inserta con el último botón de la barra de herramientas del editor de contenido, en el asistente de envíos (consulte [Acerca de la personalización](about-personalization.md)). Cuando el destinatario hace clic en este vínculo, el perfil se incluye en la lista de bloqueados (de exclusión), lo que significa que este destinatario ya no forma parte de ninguna acción de entrega.
 
-Sin embargo, los destinatarios pueden optar por cancelar la suscripción de un servicio sin cancelar la suscripción de todos los servicios. Para permitirlo, puede utilizar un formulario web (consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} (documentación de Campaign v8)) o insertar un vínculo personalizado para darse de baja. Consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=es){target="_blank"}.
+Sin embargo, los destinatarios pueden optar por cancelar la suscripción de un servicio sin cancelar la suscripción de todos los servicios. Para ello, puede utilizar un formulario web [consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/adding-fields-to-a-web-form#subscription-checkboxes){target="_blank"} (documentación de la versión 8 de Campaign)] o insertar un enlace personalizado para darse de baja. Consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/personalize/personalization-blocks.html?lang=es){target="_blank"}.
 
 También puede cancelar la suscripción de un destinatario manualmente desde el perfil del destinatario. Para ello, haga clic en la pestaña **[!UICONTROL Subscriptions]** del destinatario correspondiente, seleccione los servicios informativos y haga clic en **[!UICONTROL Delete]**.
 
