@@ -41,9 +41,9 @@ level_v2:
   - id: e8ccd51f-da0d-4e3b-939b-e30d5ebb1ea5
     internal-label: Beginner
 source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '196'
-ht-degree: 76%
+ht-degree: 100%
 ---
 # Conectores de Campaign {#about-connectors}
 
@@ -57,8 +57,8 @@ Los conectores disponibles se enumeran a continuación:
 
 También puede integrar Campaign con múltiples sistemas, como:
 
-* [!DNL Adobe CX Enterprise] soluciones: Adobe Experience Manager, Adobe Target, Adobe Audience Manager, Experience Cloud déclencheur, etc. [Más información](../../integrations/using/about-campaign-integrations.md)
-* Adobe Identity Management System (IMS) para el inicio de sesión único (SSO), para proteger el acceso a su instancia de Campaign y conectarse a Adobe Campaign con la misma Adobe ID que para las otras [!DNL CX Enterprise] soluciones. [Más información](../../integrations/using/about-adobe-id.md).
+* Soluciones de [!DNL Adobe CX Enterprise]: Adobe Experience Manager, Adobe Target, Adobe Audience Manager, activadores de Experience Cloud, etc. [Más información](../../integrations/using/about-campaign-integrations.md)
+* El sistema de administración de identidades de Adobe (IMS) para el inicio de sesión único (SSO), con el fin de garantizar un acceso seguro a su instancia de Campaign y conectarse a Adobe Campaign con el mismo Adobe ID que utiliza para las demás soluciones de [!DNL CX Enterprise]. [Más información](../../integrations/using/about-adobe-id.md).
 * Directorio LDAP, para unificar la administración del acceso. [Más información](../../installation/using/connecting-through-ldap.md).
 
 >[!NOTE]

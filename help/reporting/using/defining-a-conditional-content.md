@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '285'
-ht-degree: 81%
+ht-degree: 100%
 ---
 # Definición de contenido condicional{#defining-a-conditional-content}
 
@@ -49,7 +49,7 @@ Para que la visualización de parte de un informe sea condicional, debe definir 
 
 Las condiciones de visibilidad pueden depender del estado del operador o de los elementos seleccionados o introducidos en la página del informe.
 
-En [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentación de Campaign v8) se proporcionan ejemplos que muestran la visualización condicional de elementos en una página.
+En [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/form-rendering#defining-fields-conditional-display){target="_blank"} (documentación de Campaign v8) se ofrecen ejemplos que ilustran la visualización condicional de elementos en una página.
 
 En el ejemplo siguiente, la condición de visualización depende del idioma:
 
@@ -72,6 +72,6 @@ Esta actividad se basa en el siguiente principio operativo:
 
 1. Seleccione **[!UICONTROL Enable default transition]** para añadir una transición en caso de que no se cumpla una de las condiciones configuradas.
 
-   Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} (documentación de Campaign v8).
+   Para obtener más información al respecto, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/defining-web-forms-page-sequencing#conditional-page-display){target="_blank"} (documentación de la versión 8 de Campaign).
 
 Se puede colocar una actividad **[!UICONTROL Test]** al principio del gráfico para condicionar la visualización en función del perfil del contexto o del operador, por ejemplo.

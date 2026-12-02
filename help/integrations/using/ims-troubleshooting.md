@@ -34,9 +34,9 @@ topic_v2:
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
 source-git-commit: 368b67eeb68b0944be5db674fd6a18914dea86ad
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '486'
-ht-degree: 86%
+ht-degree: 100%
 ---
 # Solución de problemas de IMS{#ims-troubleshooting}
 
@@ -64,7 +64,7 @@ Si la cuenta externa tiene un campo **Product Context**, compruebe que su valor 
 
 Asegúrese de que el contexto del producto sea el mismo para Campaign y [!DNL Adobe CX Enterprise].
 
-Por ejemplo, si **Product Context** no aparece, el contexto predeterminado del producto debería ser **dma_campaign** tanto en Campaign como en [!DNL CX Enterprise]. Si aparece el campo **Contexto del producto**, el contexto predeterminado del producto debería ser **dma_campaign_classic** tanto en Campaign como en [!DNL CX Enterprise].
+Por ejemplo, si no aparece el **Contexto del producto**, el contexto del producto predeterminado debería ser **dma_campaign** tanto en Campaign como en [!DNL CX Enterprise]. Si aparece el campo **Contexto del producto**, el contexto del producto predeterminado debería ser **dma_campaign_classic** tanto en Campaign como en [!DNL CX Enterprise].
 
 **[!UICONTROL IMS Server URL]**
 

@@ -35,9 +35,9 @@ topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
 source-git-commit: 9753491edbeba9df2c0a9dcf53b3bd5ea87c32ca
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '1291'
-ht-degree: 96%
+ht-degree: 100%
 ---
 # Configuración de instancias {#creating-a-shared-connection}
 
@@ -49,7 +49,7 @@ Para utilizar las funcionalidades de mensajería transaccional, debe configurar 
 
 >[!IMPORTANT]
 >
->Las extensiones de esquema afectadas por los recursos utilizados por [flujos de trabajo técnicos del centro de mensajes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (documentación de Campaign v8) en cualquiera de las instancias de control o de ejecución deben duplicarse en las demás instancias utilizadas por el módulo de mensajería transaccional.
+>Las extensiones de esquema que afectan a los recursos utilizados por los [flujos de trabajo técnicos del centro de mensajes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/config/settings/transactional-msg-settings#technical-workflows){target="_blank"} (documentación de Campaign v8), tanto en las instancias de control como en las de ejecución, deben duplicarse en las demás instancias utilizadas por el módulo de mensajería transaccional.
 
 También debe especificar y conectar las instancias de ejecución a las instancias de control.
 

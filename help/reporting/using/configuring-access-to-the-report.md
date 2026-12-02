@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '777'
-ht-degree: 95%
+ht-degree: 100%
 ---
 # Configuración del acceso al informe{#configuring-access-to-the-report}
 
@@ -141,7 +141,7 @@ Para más información, consulte [Informe de contexto de visualización](#report
 
 La configuración específica permite controlar los errores. El parámetro **_uuid** se encuentra en la dirección URL del informe. Se le puede añadir la configuración **&amp;_preview** o **&amp;_debug**.
 
-Para obtener más información sobre esta configuración, consulte la sección **Definición de propiedades de formulario web** del capítulo [Formularios web](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentación de Campaign v8).
+Para obtener más información sobre estos ajustes, consulte la sección **Definición de las propiedades de los formularios web** del capítulo [Formularios web](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/about-web-forms){target="_blank"} (documentación de la versión 8 de Campaign).
 
 ## Publicación del informe {#publishing-the-report}
 

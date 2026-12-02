@@ -29,9 +29,9 @@ topic_v2:
   - id: aa2f3246-cb95-4b30-8899-fdf7d73550cc
     internal-label: Reporting
 source-git-commit: 00c9aab788ae3d4fb600d08b9ab9604e3a14d7af
-workflow-type: tm+mt
+workflow-type: ht
 source-wordcount: '554'
-ht-degree: 94%
+ht-degree: 100%
 ---
 # Creación de un gráfico{#creating-a-chart}
 
@@ -143,7 +143,7 @@ Este tipo de gráfico le permite realizar un seguimiento de la tasa de conversi�
 
 Puede definir una acción cuando el usuario haga clic en el gráfico. Abra la ventana **[!UICONTROL Interaction events]** y seleccione la acción que desea realizar.
 
-Los tipos de interacción posibles y sus configuraciones se detallan en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (documentación de Campaign v8).
+Los posibles tipos de interacción y sus configuraciones se detallan en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/content/web-forms/static-elements-in-a-web-form#inserting-html-content){target="_blank"} (documentación de Campaign v8).
 
 ![](assets/s_ncs_advuser_report_wizard_017.png)
 
