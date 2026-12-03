@@ -8,9 +8,9 @@ user-guide-description: Documentación de producto para Adobe Campaign Classic v
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: c91e1492fa82d528f1f69892a1714787bb592e19
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1217'
+source-wordcount: '1129'
 ht-degree: 99%
 ---
 
@@ -41,6 +41,7 @@ ht-degree: 99%
     + [Acerca de los perfiles](platform/using/about-profiles.md)
     + [Actualización de datos](platform/using/updating-data.md)
   + [Importación y exportación de datos](platform/using/import-and-export-data.md)
+  + [Introducción a la creación de informes](reporting/using/about-reporting.md)
   + Permisos {#permissions}
     + [Introducción a los permisos](platform/using/access-management.md)
     + Autenticación nativa (heredada) {#native}
@@ -345,30 +346,6 @@ ht-degree: 99%
     + [Modificación del comportamiento del motor estándar](interaction/using/hooks.md)
     + [Arquitecturas distribuidas](interaction/using/distributed-architectures.md)
     + [Configuración del búfer de datos](installation/using/interaction-data-buffer.md)
-+ Diseño y uso compartido de informes {#reporting}
-  + Introducción a la creación de informes {#reporting-in-adobe-campaign}
-    + [Prácticas recomendadas para la creación de informes](reporting/using/best-practices.md)
-  + Acceso a informes integrados {#accessing-built-in-reports}
-    + [Acerca de los informes integrados](reporting/using/about-campaign-built-in-reports.md)
-  + Análisis de poblaciones {#analyzing-populations}
-    + [Qué es el análisis descriptivo](reporting/using/about-descriptive-analysis.md)
-    + [Creación de su primer informe de análisis descriptivo](reporting/using/using-the-descriptive-analysis-wizard.md)
-    + [Administración y configuración del informe de análisis](reporting/using/processing-a-report.md)
-    + [Casos de uso de creación de informes de análisis](reporting/using/use-cases.md)
-  + Creación de informes nuevos {#creating-new-reports}
-    + [Pasos clave para diseñar un informe](reporting/using/about-reports-creation-in-campaign.md)
-    + [Creación de un informe nuevo](reporting/using/creating-a-new-report.md)
-    + [Recopilación de datos para analizar](reporting/using/collecting-data-to-analyze.md)
-    + [Uso del contexto](reporting/using/using-the-context.md)
-    + [Creación de una tabla](reporting/using/creating-a-table.md)
-    + [Creación de un gráfico](reporting/using/creating-a-chart.md)
-    + [Diseño de elementos](reporting/using/element-layout.md)
-    + [Definición de contenido condicional](reporting/using/defining-a-conditional-content.md)
-    + [Funciones avanzadas](reporting/using/advanced-functionalities.md)
-    + [Propiedades del informe](reporting/using/properties-of-the-report.md)
-    + [Configuración del acceso al informe](reporting/using/configuring-access-to-the-report.md)
-    + [Acciones sobre los informes](reporting/using/actions-on-reports.md)
-  + [Diseño de informes con cubos](reporting/using/ac-cubes.md)
 + Integración con [!DNL Adobe CX Enterprise] {#integrating-with-adobe-experience-cloud}
   + [Introducción a las integraciones de Campaign](integrations/using/about-campaign-integrations.md)
   + [Creación de la cuenta técnica de Adobe](integrations/using/oauth-technical-account.md)

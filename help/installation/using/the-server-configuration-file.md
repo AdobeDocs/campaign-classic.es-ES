@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Optimization
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1b8805ac952da110858c88fc2c252aece69ad2bf
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '8113'
+source-wordcount: '8130'
 ht-degree: 8%
 ---
 # El archivo de configuración del servidor{#the-server-configuration-file}
@@ -729,7 +729,7 @@ Estos son los diferentes parámetros del nodo **ims**. Esta es la configuración
 
 Estos son los diferentes parámetros del nodo **javaScript**. Esta es la configuración del intérprete de JavaScript.
 
-Para obtener más información, consulte [Documentación de informes](../../reporting/using/actions-on-reports.md#memory-allocation).
+Para obtener más información, consulte [Documentación de informes](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 

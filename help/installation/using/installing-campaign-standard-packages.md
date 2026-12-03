@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1468'
-ht-degree: 16%
+source-wordcount: '1480'
+ht-degree: 18%
 ---
 # Instalación de paquetes integrados de Campaign Classic{#installing-campaign-standard-packages}
 
@@ -168,7 +168,7 @@ La siguiente tabla enumera todos los paquetes integrados de Campaign.
   </tr> 
   <tr> 
    <td> Análisis de marketing<br /> </td> 
-   <td> Permite analizar y medir datos, calcular estadísticas y simplificar y optimizar la creación y el cálculo de informes. Además, puede crear informes y generar poblaciones objetivo. Opcional. <a href="../../reporting/using/ac-cubes.md">Más información</a><br /> </td> 
+   <td> Permite analizar y medir datos, calcular estadísticas y simplificar y optimizar la creación y el cálculo de informes. Además, puede crear informes y generar poblaciones objetivo. Opcional. <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/cubes/gs-cubes" target="_blank">Más información</a><br /> </td> 
    <td> Marketing<br /> </td> 
   </tr> 
   <tr> 
