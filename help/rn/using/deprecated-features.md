@@ -43,10 +43,10 @@ topic_v2:
     internal-label: Security
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 503b0c03759c7ca69626252699555a1c7724c324
+source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
 workflow-type: tm+mt
-source-wordcount: '1846'
-ht-degree: 97%
+source-wordcount: '1862'
+ht-degree: 96%
 ---
 # Funciones obsoletas y eliminadas {#deprecated-and-removed-features}
 
@@ -129,13 +129,13 @@ Esta sección enumera las funciones y capacidades que se han eliminado de Campai
   <tr>
   <td>Autenticación OAuth (OAuth y JWT)<br></td>
   <td><p> La autenticación de la integración de los activadores, basada originalmente en la configuración de autenticación OAUTH para acceder a la canalización, ahora se ha cambiado y se ha movido a Adobe I/O. Este modo de autenticación había quedado obsoleto con la versión 20.3 de Campaign.<p>
-  <p>Si utilizaba la integración de Déclencheur, aprenda a adaptar la implementación <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">en esta página</a> (documentación de Campaign v8).</p> 
+  <p>Si utilizaba la integración de Déclencheur, aprenda a adaptar la implementación <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/ac-triggers" target="_blank">en esta página</a> (documentación de Campaign v8).</p> 
   <p>Para obtener más información sobre la depreciación de la autenticación OAuth, consulte esta <a href="https://github.com/AdobeDocs/analytics-1.4-apis/blob/master/docs/APIEOL.md">página</a>.</p> 
   <!--p><em>Target removal date: October 20, 2021. Hosted environments benefit from an extension until May 25, 2022. </em></p-->
   </td>
   </tr>
    <td>Creación de informes<br></td>
-   <td><p>Tras el fin de la vida útil del Flash Player de Adobe, el informe Medición y el motor de renderización Gráfico ya no están disponibles. <a href="../../reporting/using/creating-a-new-report.md">Más información</a></p>
+   <td><p>Tras el fin de la vida útil del Flash Player de Adobe, el informe Medición y el motor de renderización Gráfico ya no están disponibles. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Más información</a></p>
   </tr>
   <tr>  
    <td>Canal de fax<br></td>
@@ -143,7 +143,7 @@ Esta sección enumera las funciones y capacidades que se han eliminado de Campai
   </tr>
   <tr>
   <td>Dominio de Demdex<br></td>
-  <td><p> A partir de la versión 21.1.3 de Campaign, el dominio de demdex utilizado para importar y exportar públicos a Adobe CX Enterprise ya no está disponible. <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Más información</a> (documentación de Campaign v8)</p> 
+  <td><p> A partir de la versión 21.1.3 de Campaign, el dominio de demdex utilizado para importar y exportar públicos a Adobe CX Enterprise ya no está disponible. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/audience/create-audiences/configuring-shared-audiences-integration-in-adobe-campaign" target="_blank">Más información</a> (documentación de Campaign v8)</p> 
   </td>
   </tr>
    <tr> 
