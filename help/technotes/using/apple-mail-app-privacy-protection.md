@@ -369,11 +369,11 @@ Por todos estos motivos, le recomendamos encarecidamente que exporte estos datos
 
 #### ¿Cómo se pueden conservar los datos de seguimiento?
 
-Para conservar los datos de seguimiento, debe exportarlos de Adobe Campaign a su sistema de información. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
+Para conservar los datos de seguimiento, debe exportarlos de Adobe Campaign a su sistema de información. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8).
 
 >[!IMPORTANT]
 >
->El siguiente ejemplo se centra en el esquema predeterminado `nms:Recipient`, que es el esquema de perfil predeterminado. Si utiliza asignaciones de destino personalizadas adicionales que se adjuntan a perfiles personalizados, le recomendamos que amplíe esta estrategia de exportación a todas las tablas de registros personalizados. [Más información](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8).
+>El siguiente ejemplo se centra en el esquema predeterminado `nms:Recipient`, que es el esquema de perfil predeterminado. Si utiliza asignaciones de destino personalizadas adicionales que se adjuntan a perfiles personalizados, le recomendamos que amplíe esta estrategia de exportación a todas las tablas de registros personalizados. [Más información](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8).
 
 ##### Principio
 

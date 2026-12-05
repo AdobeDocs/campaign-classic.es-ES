@@ -44,23 +44,23 @@ Campaign permite cargar datos de archivos en la base de datos y extraer datos de
 >
 >Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Esta página enumera estas páginas y describe la información específica de las implementaciones locales e híbridas.
 >
->[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
+>[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"}
 
 ## Importación y exportación en la documentación de Campaign v8 {#v8-documentation}
 
-* [Importar y exportar datos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} (documentación de Campaign v8): información general de todas las páginas de importación y exportación.
-* [Use los asistentes de importación y exportación](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8): configure una importación o exportación paso a paso, asigne los campos, reconcilie los datos y administre errores.
-* [Importar ejemplos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"} (documentación de Campaign v8): ejemplos genéricos para importar una lista de destinatarios, agregar nuevos registros, actualizar, insertar y enriquecer datos.
-* [Supervisar la ejecución de trabajos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} (documentación de Campaign v8): realice un seguimiento de los trabajos de importación y exportación, lea sus registros y rechazos y comprenda sus estados.
-* [Comprimir y cifrar archivos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} (documentación de Campaign v8): comprima y cifre los archivos que exporte, y descomprima y descifre los archivos que importe.
-* [Prácticas recomendadas del servidor SFTP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} (documentación de Campaign v8): use el servidor SFTP de forma segura y solucione problemas de conexión.
-* [Prácticas recomendadas de importación y exportación](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} (documentación de Campaign v8): mantenga la coherencia de los datos y evite errores comunes.
+* [Importar y exportar datos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import-and-export-data){target="_blank"} (documentación de Campaign v8): información general de todas las páginas de importación y exportación.
+* [Use los asistentes de importación y exportación](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de Campaign v8): configure una importación o exportación paso a paso, asigne los campos, reconcilie los datos y administre errores.
+* [Importar ejemplos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import-operations-samples){target="_blank"} (documentación de Campaign v8): ejemplos genéricos para importar una lista de destinatarios, agregar nuevos registros, actualizar, insertar y enriquecer datos.
+* [Supervisar la ejecución de trabajos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/monitoring-jobs-execution){target="_blank"} (documentación de Campaign v8): realice un seguimiento de los trabajos de importación y exportación, lea sus registros y rechazos y comprenda sus estados.
+* [Comprimir y cifrar archivos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} (documentación de Campaign v8): comprima y cifre los archivos que exporte, y descomprima y descifre los archivos que importe.
+* [Prácticas recomendadas del servidor SFTP](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} (documentación de Campaign v8): use el servidor SFTP de forma segura y solucione problemas de conexión.
+* [Prácticas recomendadas de importación y exportación](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import-export-best-practices){target="_blank"} (documentación de Campaign v8): mantenga la coherencia de los datos y evite errores comunes.
 
 ## Específicas para implementaciones locales e híbridas {#on-premise-hybrid}
 
 ### Instalación de las utilidades de compresión y cifrado {#install-utilities}
 
-Si la instalación de Adobe Campaign está in situ, instale la utilidad que desee utilizar (por ejemplo, GPG o GZIP) así como las claves necesarias (clave de cifrado) en el servidor de aplicaciones. A continuación, siga los pasos descritos en [Comprimir y cifrar archivos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} (documentación de Campaign v8).
+Si la instalación de Adobe Campaign está in situ, instale la utilidad que desee utilizar (por ejemplo, GPG o GZIP) así como las claves necesarias (clave de cifrado) en el servidor de aplicaciones. A continuación, siga los pasos descritos en [Comprimir y cifrar archivos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/compress-encrypt-files){target="_blank"} (documentación de Campaign v8).
 
 ### Configuración de los comandos de preprocesamiento {#preprocessing-commands}
 
@@ -74,7 +74,7 @@ Para descifrar archivos con una clave generada en la Panel de control de Campaig
 
 ### Solucionar el error &quot;No se pudo resolver el nombre de host&quot; {#resolve-host-name}
 
-Cuando falla una transferencia de archivos con el error &quot;No se pudo resolver el nombre de host&quot;, los registros de sesión y las comprobaciones de lista de permitidos se describen en [Prácticas recomendadas del servidor SFTP](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} (Documentación de Campaign v8). Además, si puede acceder al servidor de Adobe Campaign, compruebe lo siguiente:
+Cuando falla una transferencia de archivos con el error &quot;No se pudo resolver el nombre de host&quot;, los registros de sesión y las comprobaciones de lista de permitidos se describen en [Prácticas recomendadas del servidor SFTP](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/sftp-server-usage){target="_blank"} (Documentación de Campaign v8). Además, si puede acceder al servidor de Adobe Campaign, compruebe lo siguiente:
 
 1. Compruebe si el nombre del servidor se ha agregado al servidor DNS local.
 1. Si es así, ejecute el siguiente comando en el servidor de Adobe Campaign para obtener la dirección IP:

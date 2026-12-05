@@ -729,7 +729,7 @@ Estos son los diferentes parámetros del nodo **ims**. Esta es la configuración
 
 Estos son los diferentes parámetros del nodo **javaScript**. Esta es la configuración del intérprete de JavaScript.
 
-Para obtener más información, consulte [Documentación de informes](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
+Para obtener más información, consulte [Documentación de informes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/actions-on-reports#memory-allocation){target="_blank"}.
 
 <table> 
  <thead> 
