@@ -135,7 +135,7 @@ Esta sección enumera las funciones y capacidades que se han eliminado de Campai
   </td>
   </tr>
    <td>Creación de informes<br></td>
-   <td><p>Tras el fin de la vida útil del Flash Player de Adobe, el informe Medición y el motor de renderización Gráfico ya no están disponibles. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Más información</a></p>
+   <td><p>Tras el fin de la vida útil del Flash Player de Adobe, el informe Medición y el motor de renderización Gráfico ya no están disponibles. <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/creating-new-reports/creating-a-new-report" target="_blank">Más información</a></p>
   </tr>
   <tr>  
    <td>Canal de fax<br></td>

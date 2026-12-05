@@ -118,7 +118,7 @@ Se puede exportar el contenido de una lista. Para configurar y ejecutar la expor
 
    ![](assets/s_ncs_user_export_list_start.png)
 
-   Para obtener más información sobre cómo configurar el asistente de exportación, consulte [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de la versión 8 de Campaign).
+   Para obtener más información sobre cómo configurar el asistente de exportación, consulte [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/data/import-export/import){target="_blank"} (documentación de la versión 8 de Campaign).
 
 ## Suscripción a un servicio {#subscribing-to-a-service}
 

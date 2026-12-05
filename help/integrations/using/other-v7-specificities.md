@@ -77,7 +77,7 @@ Recomendamos encarecidamente que cree una zona de seguridad específica para AEM
 
 ## Recursos {#assets}
 
-Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}.
+Para obtener más información sobre cómo usar esta característica, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"}.
 
 Estas son las características específicas de las implementaciones locales e híbridas:
 
@@ -87,7 +87,7 @@ Los activos compartidos desde Adobe Experience Cloud se pueden utilizar en los m
 
 1. Cree un nuevo correo electrónico o una nueva página de destino.
 
-   Si utiliza recursos de la biblioteca de recursos de Adobe Experience Manager, utilice una plantilla de envíos creada al [configurar la integración](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"} (documentación de Campaign v8).
+   Si utiliza recursos de la biblioteca de recursos de Adobe Experience Manager, utilice una plantilla de envíos creada al [configurar la integración](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/configuring-access-to-assets#integrating-with-aem-assets){target="_blank"} (documentación de Campaign v8).
 
    Si no tiene esta plantilla específica, asegúrese de que en las **propiedades** de envío, la **[!UICONTROL Content editing mode]** (pestaña **[!UICONTROL Advanced]**) esté configurada como **DCE** y que se proporcione la cuenta externa de AEM que desea utilizar para acceder a la biblioteca de recursos de AEM Assets.
 
@@ -107,7 +107,7 @@ Los activos compartidos desde Adobe Experience Cloud se pueden utilizar en los m
 
 1. En la ventana de selección que se abre, seleccione una imagen y, a continuación, confirme la selección.
 
-   Las imágenes disponibles provienen de la biblioteca de Adobe Experience Cloud o de la biblioteca de AEM Assets, según la configuración de la instancia de Adobe Campaign. Consulte la sección [Configuración del acceso a Assets](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} (documentación de Campaign v8).
+   Las imágenes disponibles provienen de la biblioteca de Adobe Experience Cloud o de la biblioteca de AEM Assets, según la configuración de la instancia de Adobe Campaign. Consulte la sección [Configuración del acceso a Assets](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/connect/configuring-access-to-assets){target="_blank"} (documentación de Campaign v8).
 
    ![](assets/dam_shared_image_selection.png)
 
