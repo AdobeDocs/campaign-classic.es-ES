@@ -66,7 +66,7 @@ Estos son los pasos que debe seguir:
 
 ### Paso 1: Selección del motor de la base de datos {#step-1---selecting-the-database-engine}
 
-Seleccione el motor de base de datos de entre los que se encuentran en la lista desplegable.
+Select utiliza el motor de base de datos entre los que se encuentran en la lista desplegable.
 
 ![](assets/s_ncs_install_db_select_engine.png)
 
@@ -126,7 +126,7 @@ Debe definir la siguiente configuración:
 
 ### Paso 4: Paquetes para instalar {#step-4---packages-to-install}
 
-Seleccione los paquetes que desea instalar.
+Select los paquetes que desea instalar.
 
 Consulte el contrato de licencia para comprobar qué soluciones y opciones puede instalar, como Interacción o Marketing social.
 
@@ -225,7 +225,7 @@ Debe definir la siguiente configuración:
 
 ### Paso 3: Paquetes para instalar {#step-3---packages-to-install}
 
-Seleccione los paquetes que desea instalar.
+Select los paquetes que desea instalar.
 
 Consulte el acuerdo de licencia para comprobar qué soluciones y opciones puede instalar, como &quot;Interacción&quot; o &quot;Posibles clientes&quot;.
 
