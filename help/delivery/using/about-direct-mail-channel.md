@@ -67,15 +67,15 @@ Para obtener más información sobre el canal de correo directo, consulte la [do
 Conozca los pasos clave relacionados con la creación de envíos de correo electrónico y la definición de público **en la documentación de Campaign v8**:
 
 * [Crear un envío de correo directo](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=es#creating-a-direct-mail-delivery){target="_blank"}: obtenga información sobre los diferentes pasos necesarios para crear un envío de correo directo.
-* [Definir el público de correo directo](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-audience){target="_blank"}: aprenda a definir el público para su envío de correo directo identificando los perfiles de destino.
-* [Definir el contenido del correo directo](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#defining-the-direct-mail-content){target="_blank"}: aprenda a definir el contenido de su envío de correo directo, incluidos los elementos de personalización y los campos de datos.
+* [Definir el público de correo directo](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=es#defining-the-direct-mail-audience){target="_blank"}: aprenda a definir el público para su envío de correo directo identificando los perfiles de destino.
+* [Definir el contenido del correo directo](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=es#defining-the-direct-mail-content){target="_blank"}: aprenda a definir el contenido de su envío de correo directo, incluidos los elementos de personalización y los campos de datos.
 
 >[!TAB Validación y envío del correo directo]
 
 Consulte estas páginas para aprender a validar y realizar envíos de correo directo **en la documentación de la versión 8 de Campaign**:
 
 * [Validar el envío](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=es#validating){target="_blank"}: aprenda a comprobar el resultado del análisis y el contenido del archivo de salida.
-* [Realizar el envío](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html#start-delivery){target="_blank"}: aprenda a realizar el envío de correo directo generando el archivo de extracción.
+* [Realizar el envío](https://experienceleague.adobe.com/docs/campaign/campaign-v8/send/direct-mail.html?lang=es#start-delivery){target="_blank"}: aprenda a realizar el envío de correo directo generando el archivo de extracción.
 
 
 

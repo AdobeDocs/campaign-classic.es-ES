@@ -39,10 +39,10 @@ Las direcciones semilla permiten recibir una copia de una entrega para comprobar
 
 >[!TAB Documentación de direcciones semilla]
 
-Para obtener más información sobre las direcciones semilla, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
+Para obtener más información sobre las direcciones semilla, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target=_blank}.
 
 
-[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
+[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"}
 
 
 >[!TAB Usar direcciones semilla]
