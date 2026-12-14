@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Optimization
   - id: f4e6943a-c91a-4134-a2c7-f4f20cfff2f0
     internal-label: Privacy
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1480'
-ht-degree: 18%
+source-wordcount: '1493'
+ht-degree: 17%
 ---
 # Instalación de paquetes integrados de Campaign Classic{#installing-campaign-standard-packages}
 
@@ -158,7 +158,7 @@ La siguiente tabla enumera todos los paquetes integrados de Campaign.
   </tr> 
   <tr> 
    <td> Administrador de contenido<br /> </td> 
-   <td> Crea boletines informativos o sitios web recurrentes y, a continuación, valida y publica los mensajes. <a href="../../delivery/using/about-content-management.md">Más información</a> <br /> </td> 
+   <td> Crea boletines informativos o sitios web recurrentes y, a continuación, valida y publica los mensajes. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Más información</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

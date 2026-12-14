@@ -8,9 +8,9 @@ user-guide-description: Documentación de producto para Adobe Campaign Classic v
 sub-product: adobe campaign classic
 type: Documentation
 nudge: false
-source-git-commit: 64e07f44352a5e0f6463e61cd3352c2193e553f3
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
-source-wordcount: '1129'
+source-wordcount: '1014'
 ht-degree: 99%
 ---
 
@@ -47,8 +47,7 @@ ht-degree: 99%
     + Autenticación nativa (heredada) {#native}
       + [Creación y administración de operadores](platform/using/access-management-operators.md)
       + [Creación y administración de grupos](platform/using/access-management-groups.md)
-  + Conectores CRM {#connectors}
-    + [Introducción a los conectores CRM](platform/using/crm-connectors.md)
+  + [Conectores CRM](platform/using/crm-connectors.md)
 + Instalación y configuración {#installing-campaign-classic}
   + Principios de arquitectura {#architecture-and-hosting-models}
     + [Arquitectura general](installation/using/general-architecture.md)
@@ -244,8 +243,7 @@ ht-degree: 99%
     + [Estructura de un esquema de datos](configuration/using/structure-of-a-data-schema.md)
     + [Regeneración de esquemas](configuration/using/regenerating-schemas.md)
     + [Ejemplos de la edición de esquemas](configuration/using/examples-of-schemas-edition.md)
-  + Formularios de entrada {#input-forms}
-    + [Editar formularios](configuration/using/editing-forms.md)
+  + [Formularios de entrada](configuration/using/editing-forms.md)
   + API {#api}
     + [Acerca de los servicios web](configuration/using/about-web-services.md)
     + [Llamadas al servicio web](configuration/using/web-service-calls.md)
@@ -257,8 +255,7 @@ ht-degree: 99%
   + Jerarquía de navegación {#navigation-hierarchy}
     + [Configuración de la jerarquía de Explorer](configuration/using/configuration.md)
     + [Editar la jerarquía de Explorer](configuration/using/edition.md)
-  + Usar una tabla de destinatarios personalizada {#use-a-custom-recipient-table}
-    + [Acerca de la tabla de destinatarios personalizada](configuration/using/about-custom-recipient-table.md)
+  + [Usar una tabla de destinatarios personalizada](configuration/using/about-custom-recipient-table.md)
   + Configuración del seguimiento web {#setting-up-web-tracking}
     + [Acerca del seguimiento web](configuration/using/about-web-tracking.md)
     + [Modo de seguimiento web](configuration/using/web-tracking-mode.md)
@@ -274,6 +271,7 @@ ht-degree: 99%
   + {hide-from-toc}[Configuración del envío: OCULTO](delivery/using/delivery-settings.md)
   + [Envío de correos electrónicos](delivery/using/about-email-channel.md)
   + Envío de SMS {#sending-messages-on-mobiles}
+    + [Acerca de los mensajes SMS](delivery/using/about-sms-channel.md)
     + Configuración del canal de SMS {#sms-set-up}
       + [Configuración de SMS en una instancia independiente](delivery/using/sms-set-up.md)
       + [Configuración de SMS en una infraestructura intermediaria](delivery/using/sms-set-up-mid.md)
@@ -284,28 +282,10 @@ ht-degree: 99%
   + Envío de notificaciones push {#sending-push-notifications}
     + {hide-from-toc}[Solución de problemas: OCULTO](delivery/using/push-troubleshooting.md)
   + [Envío de correos directos](delivery/using/about-direct-mail-channel.md)
-  + Personalizar los envíos {#personalizing-deliveries}
-    + [Acerca de la personalización](delivery/using/about-personalization.md)
-  + Uso de direcciones semilla {#using-seed-addresses}
-    + [Caso de uso: seleccionar direcciones semilla según determinados criterios](delivery/using/use-case-selecting-seed-addresses-on-criteria.md)
-    + [Caso de uso: configurar la sustitución de campos](delivery/using/use-case-configuring-the-field-substitution.md)
-  + Prueba A/B {#a-b-testing}
-    + [Introducción a las pruebas A/B](delivery/using/get-started-a-b-testing.md)
-    + [Configuración de las pruebas A/B](delivery/using/configuring-a-b-testing.md)
-    + Caso de uso {#use-case}
-      + [Acerca de este caso de uso](delivery/using/a-b-testing-use-case.md)
-      + [Crear un flujo de trabajo de segmentación](delivery/using/a-b-testing-uc-targeting-workflow.md)
-      + [Configuración de muestras de población](delivery/using/a-b-testing-uc-population-samples.md)
-      + [Creación de plantillas de envíos](delivery/using/a-b-testing-uc-delivery-templates.md)
-      + [Configuración de envíos](delivery/using/a-b-testing-uc-configuring-deliveries.md)
-      + [Creación de script](delivery/using/a-b-testing-uc-script.md)
-      + [Definición del envío final](delivery/using/a-b-testing-uc-final-delivery.md)
-      + [Inicio del flujo de trabajo](delivery/using/a-b-testing-uc-start-workflow.md)
-      + [Análisis del resultado](delivery/using/a-b-testing-uc-analyzing.md)
-  + Servicios y suscripciones {#subscriptions-and-referrals}
-    + [Acerca de los servicios y las suscripciones](delivery/using/about-services-and-subscriptions.md)
-    + [Administración de las suscripciones](delivery/using/managing-subscriptions.md)
-    + [Marketing viral y social](delivery/using/viral-and-social-marketing.md)
+  + [Personalizar los envíos](delivery/using/about-personalization.md)
+  + [Uso de direcciones semilla](delivery/using/about-seed-addresses.md)
+  + [Prueba A/B](delivery/using/about-a-b-testing.md)
+  + [Servicios y suscripciones](delivery/using/about-services-and-subscriptions.md)
   + Monitorización de los envíos {#monitoring-deliveries}
     + [Monitorización del rendimiento de la entrega](delivery/using/about-delivery-monitoring.md)
     + [Seguimiento de mensajes](delivery/using/about-message-tracking.md)
@@ -316,29 +296,17 @@ ht-degree: 99%
     + [¿Qué es la entregabilidad?](delivery/using/about-deliverability.md)
     + [Representación de la bandeja de entrada](delivery/using/inbox-rendering.md)
     + [Solución de problemas](delivery/using/deliverability-faq.md)
-  + Módulo de administración de contenido {#content-management}
-    + [Acerca de la administración de contenido](delivery/using/about-content-management.md)
-    + [Recursos y principios del gestor de contenido](delivery/using/content-manager-resources-and-principles.md)
-    + [Caso de uso: Creación de administración de contenido](delivery/using/use-case-creating-content-management.md)
-    + [Esquemas de datos](delivery/using/data-schemas.md)
-    + [Formularios de entrada](delivery/using/input-forms.md)
-    + [Formato](delivery/using/formatting.md)
-    + [Plantillas de publicación](delivery/using/publication-templates.md)
-    + [Uso de una plantilla de contenido](delivery/using/using-a-content-template.md)
-    + [Enriquecimiento del contenido](delivery/using/enriching-content.md)
-    + [Automatización mediante flujos de trabajo](delivery/using/automating-via-workflows.md)
+  + [Módulo de administración de contenido](delivery/using/content-management-module.md)
 + Mensajería transaccional {#transactional-messaging}
   + [Introducción a la mensajería transaccional](message-center/using/about-transactional-messaging.md)
   + Configuración de la mensajería transaccional {#configure-transactional-messaging}
     + [Arquitectura de la mensajería transaccional](message-center/using/transactional-messaging-architecture.md)
     + [Configuración de instancias](message-center/using/configuring-instances.md)
     + [Configuraciones adicionales](message-center/using/additional-configurations.md)
-  + Plantillas de mensaje {#message-templates}
-    + [Prueba de plantillas de mensajes](message-center/using/testing-message-templates.md)
+  + [Plantillas de mensaje](message-center/using/testing-message-templates.md)
   + [Caso de uso](message-center/using/transactional-email-with-attachments.md)
 + Administración de ofertas {#managing-offers}
-  + Introducción a la interacción {#interaction-overview}
-    + [Interacción y gestión de ofertas](interaction/using/interaction-and-offer-management.md)
+  + [Introducción a la interacción](interaction/using/interaction-and-offer-management.md)
   + Parámetros avanzados {#advanced-parameters}
     + [Uso de parámetros avanzados](interaction/using/using-advanced-parameters.md)
     + [Datos adicionales](interaction/using/additional-data.md)
@@ -357,8 +325,7 @@ ht-degree: 99%
     + [Introducción al conector de Adobe Analytics](integrations/using/gs-aa.md)
     + [Aprovisionamiento del Conector de Adobe Analytics](integrations/using/adobe-analytics-provisioning.md)
   + [Otras características específicas de la integración de v7](integrations/using/other-v7-specificities.md)
-+ Integración con medios sociales {#integrating-with-social-media}
-  + [Acerca del marketing social](social/using/about-social-marketing.md)
++ [Integración con medios sociales](social/using/about-social-marketing.md)
 + Notas técnicas {#technotes}
   + [Recomendaciones de tamaño de hardware](technotes/using/hardware-sizing.md)
   + [Envío con el servidor de MTA mejorado](delivery/using/sending-with-enhanced-mta.md)

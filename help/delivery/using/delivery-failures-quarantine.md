@@ -41,7 +41,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d7e5f68c0d2e0b94fd5cfdf2981bed29f33d9f62
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
 workflow-type: tm+mt
 source-wordcount: '1721'
 ht-degree: 37%
@@ -57,7 +57,7 @@ ht-degree: 37%
 >
 >Esta página documenta la **configuración específica de Campaign Classic v7** para la administración de correo de rebote y cuarentena en implementaciones híbridas y locales.
 
-## Comprensión de los errores de envío
+## Comprensión de los errores de envío {#understanding-delivery-failures}
 
 Para obtener conceptos comunes sobre errores de entrega, tipos de error e instrucciones para la solución de problemas, consulte la [documentación de Campaign v8 Understanding delivery failures](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/monitor/delivery-failures){target="_blank"}.
 
@@ -73,7 +73,7 @@ La plataforma Adobe Campaign recopila los mensajes de error asíncronos a travé
 
 >[!NOTE]
 >
->Para los usuarios de Cloud Services administrados de Campaign v8, la configuración del buzón de rechazos la realiza y administra Adobe. No se requiere ninguna configuración.
+>Para los usuarios de Managed Cloud Services de Campaign v8, la configuración del buzón de rechazos la realiza y administra Adobe. No se requiere ninguna configuración.
 
 ### Administración de cualificación de correo rechazado {#bounce-mail-qualification-management}
 
@@ -143,7 +143,7 @@ Para instalaciones on-premise, el MTA aplica una sola regla de **Administración
 <!--![](assets/tech_quarant_domain_rules_02.png)-->
 
 * Se puede elegir si activar o no determinadas normas de identificación y claves de cifrado para comprobar el nombre del dominio como, por ejemplo, **ID de remitente**, **DomainKeys**, **DKIM** y **S/MIME**.
-* Los parámetros **SMTP relay** permiten configurar la dirección IP y el puerto de un servidor de transmisión para un dominio determinado. Para obtener más información, consulte [esta sección](../../installation/using/configuring-campaign-server.md#smtp-relay).
+* Los parámetros **SMTP relay** permiten configurar la dirección IP y el puerto de un servidor de transmisión para un dominio determinado. Para obtener más información, consulte [esta sección](../../installation/using/configuring-campaign-server.md).
 
 Si sus mensajes muestran **[!UICONTROL on behalf of]** en la dirección del remitente, asegúrese de no firmar correos electrónicos con **ID de remitente**, que es el estándar de autenticación de correo electrónico propietario obsoleto de Microsoft. Si la opción **[!UICONTROL Sender ID]** está habilitada, desmarque la casilla correspondiente y póngase en contacto con el [Servicio de atención al cliente de Adobe](https://helpx.adobe.com/es/enterprise/admin-guide.html/enterprise/using/support-for-experience-cloud.ug.html). La capacidad de envío no se ve afectada.
 
@@ -167,7 +167,7 @@ Para obtener más información sobre gestión MX, consulte [esta sección](../..
 
 >[!NOTE]
 >
->Para los usuarios de Cloud Services administrados de Campaign v8, las reglas MX y la administración de flujo de correo electrónico son administradas por Adobe como parte de la infraestructura administrada. Póngase en contacto con el Servicio de atención al cliente de Adobe si necesita ajustar la configuración MX para casos de uso específicos.
+>Para los usuarios de Managed Cloud Services de Campaign v8, las reglas MX y la administración de flujo de correo electrónico son administradas por Adobe como parte de la infraestructura administrada. Póngase en contacto con el Servicio de atención al cliente de Adobe si necesita ajustar la configuración MX para casos de uso específicos.
 
 ## Administración de cuarentena {#quarantine-management}
 
@@ -195,7 +195,7 @@ Para obtener más información, consulte [esta página](communication-channels.m
 
 >[!NOTE]
 >
->Para los usuarios de Cloud Services administrados de Campaign v8, la configuración de reintentos y los umbrales de error los administra Adobe en función del rendimiento de la IP y la reputación del dominio. No se requiere ninguna configuración.
+>Adobe administra la configuración de reintentos y los umbrales de error de los usuarios de Managed Cloud Services de Campaign v8 en función del rendimiento de la IP y la reputación del dominio. No se requiere ninguna configuración.
 
 ### Flujo de trabajo para limpieza de bases de datos {#database-cleanup-workflow}
 
@@ -215,7 +215,7 @@ Para obtener más información sobre limpieza de bases de datos, consulte [esta 
 
 >[!NOTE]
 >
->Para los usuarios de Cloud Services administrados de Campaign v8, Adobe supervisa y administra el flujo de trabajo de limpieza de la base de datos.
+>Para los usuarios de Managed Cloud Services de Campaign v8, Adobe supervisa y administra el flujo de trabajo de limpieza de la base de datos.
 
 ### Detalles específicos de cuarentena de notificaciones push {#push-quarantine-specifics}
 

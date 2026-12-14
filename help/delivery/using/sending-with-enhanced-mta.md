@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Implementation
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1446'
 ht-degree: 100%
 ---
@@ -144,7 +144,7 @@ Las calificaciones de rechazo de la tabla **[!UICONTROL Delivery log qualificati
 >
 >El servidor de correo mejorado califica el rebote SMTP y devuelve esa calificación a Campaign en forma de código de rechazo asignado a un motivo y una calificación de Campaign.
 
-Para obtener más información sobre la calificación de correo rechazado, consulte [esta sección](delivery-failures-quarantine.md#bounce-mail-qualification).
+Para obtener más información sobre la calificación de correo rechazado, consulte [esta sección](delivery-failures-quarantine.md#bounce-mail-qualification-management).
 
 ### Envío
 
@@ -181,11 +181,11 @@ Para obtener más información sobre DKIM, consulte la [Guía de prácticas reco
 
 En la vista **[!UICONTROL Summary]** de un [panel](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}de envío de correo electrónico, el porcentaje de **[!UICONTROL Success]** empieza en 100 % y luego desciende progresivamente a lo largo del [período de validez](communication-channels.md) de la entrega, a medida que se informan los rebotes suaves y duros desde el MTA mejorado a Campaign.
 
-De hecho, todos los mensajes se muestran como **[!UICONTROL Sent]** en los [registros de envío](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} en cuanto se transmiten correctamente desde Campaign al MTA mejorado. Permanecen en ese estado a menos que un [rebote](delivery-failures-quarantine.md#delivery-failure-types-and-reasons) de ese mensaje se comunique desde el MTA mejorado a Campaign, o hasta que esto ocurra.
+De hecho, todos los mensajes se muestran como **[!UICONTROL Sent]** en los [registros de envío](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/monitor/delivery-dashboard#delivery-logs-and-history){target="_blank"} en cuanto se transmiten correctamente desde Campaign al MTA mejorado. Permanecen en ese estado a menos que un [rebote](delivery-failures-quarantine.md#understanding-delivery-failures) de ese mensaje se comunique desde el MTA mejorado a Campaign, o hasta que esto ocurra.
 
 Cuando se generan informes de los mensajes de rebote duro desde el servidor de correo mejorado, su estado cambia de **[!UICONTROL Sent]** a **[!UICONTROL Failed]** y el porcentaje de **[!UICONTROL Success]** disminuye en consecuencia.
 
-Cuando se generan informes de los mensajes de rebote suave desde el servidor de correo mejorado, siguen mostrándose como **[!UICONTROL Sent]** y el porcentaje de **[!UICONTROL Success]** todavía no se actualiza. A continuación, la entrega de los mensajes de rebote suave se [reintenta](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) durante todo el período de validez del envío:
+Cuando se generan informes de los mensajes de rebote suave desde el servidor de correo mejorado, siguen mostrándose como **[!UICONTROL Sent]** y el porcentaje de **[!UICONTROL Success]** todavía no se actualiza. A continuación, la entrega de los mensajes de rebote suave se [reintenta](communication-channels.md) durante todo el período de validez del envío:
 
 * Si un reintento se realiza correctamente antes del final del período de validez, el estado del mensaje permanece como **[!UICONTROL Sent]** y el porcentaje de **[!UICONTROL Success]** permanece sin cambios.
 

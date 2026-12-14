@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Interacción y gestión de ofertas
+title: Introducción a la interacción
 description: Aprenda a enviar las mejores ofertas a sus contactos en función de las reglas de elegibilidad
 feature: Interaction, Offers
 exl-id: 62b8fdcd-8423-496c-8407-ab89a3a70721
@@ -22,14 +22,12 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77efa1dcdb82a478e93565e84099d568f6a5f5fe
-workflow-type: ht
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
 source-wordcount: '545'
 ht-degree: 100%
 ---
-# Interacción y gestión de ofertas{#interaction-and-offer-management}
-
-
+# Introducción a la interacción{#interaction-and-offer-management}
 
 La interacción permite responder en tiempo real durante una interacción con un contacto determinado (un cliente o destinatario) mediante la realización de una o varias ofertas adaptadas. Por ejemplo, estas pueden ser mensajes de comunicación sencillos, ofertas especiales sobre uno o varios productos o un servicio.
 

@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: Acerca de los servicios y las suscripciones
+title: Servicios y suscripciones
 description: Introducción a los servicios y las suscripciones en Adobe Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Subscriptions
 role: User
 exl-id: eb72f19a-7669-4596-bf9b-8c0ce22b67bf
@@ -35,17 +34,35 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 3e213ecc670d5a3cb8299c092ccbb5303858327d
-workflow-type: ht
-source-wordcount: '159'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '219'
+ht-degree: 46%
 ---
-# Acerca de los servicios y las suscripciones{#about-services-and-subscriptions}
+# Servicios y suscripciones{#about-services-and-subscriptions}
 
-Adobe Campaign permite crear y administrar servicios informativos, como los boletines informativos, y gestionar las suscripciones a estos servicios. Se pueden definir varios servicios en paralelo, como, por ejemplo: boletines de prueba para determinadas categorías de productos, temas o áreas de un sitio web, suscripciones a diversos tipos de mensajes de alerta y notificaciones en tiempo real. Consulte [Administración de suscripciones](managing-subscriptions.md).
-
-También puede permitir que los destinatarios de las entregas puedan compartirlos con miembros de su red social o profesional. Para ello, inserte los vínculos correspondientes en la entrega. Puede hacer un seguimiento de este proceso de uso compartido, así como del número de visitas a las páginas en cuestión. Para obtener más información sobre esto, consulte [Marketing viral y social](viral-and-social-marketing.md).
+Adobe Campaign permite crear y administrar servicios informativos, como los boletines informativos, y gestionar las suscripciones a estos servicios. Se pueden definir varios servicios en paralelo, como, por ejemplo: boletines de prueba para determinadas categorías de productos, temas o áreas de un sitio web, suscripciones a diversos tipos de mensajes de alerta y notificaciones en tiempo real.
 
 >[!NOTE]
 >
->Esta funcionalidad se incluye de manera predeterminada en Adobe Campaign. La aplicación opcional Social Marketing le permite ponerse en contacto con sus clientes y clientes potenciales mediante Facebook y X (anteriormente conocido como Twitter).
+>Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8.
+
+>[!BEGINTABS]
+
+>[!TAB Documentación de servicios y suscripciones]
+
+Para obtener más información sobre servicios y suscripciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+
+
+[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+
+
+>[!TAB Suscripciones y uso compartido]
+
+Obtenga información sobre cómo administrar servicios, suscripciones y el uso compartido de los envíos **en la documentación de Campaign v8**:
+
+* [Administrar suscripciones](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea y administra servicios de información y administra suscripciones.
+* [Marketing viral y social](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: permita que los destinatarios compartan sus envíos con su red y que realicen un seguimiento del uso compartido.
+
+
+>[!ENDTABS]

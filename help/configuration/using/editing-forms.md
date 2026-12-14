@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Editar formularios
+title: Formularios de entrada
 description: Editar formularios
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 33%
 ---
 
-# Editar formularios{#editing-forms}
+# Formularios de entrada{#editing-forms}
 
 Los especialistas en marketing y los operadores utilizan formularios de entrada para crear, modificar y previsualizar registros. Forms muestra una representación visual de la información.
 

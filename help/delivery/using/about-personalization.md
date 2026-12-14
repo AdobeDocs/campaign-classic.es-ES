@@ -1,8 +1,7 @@
 ---
 product: campaign
-title: Introducción a la personalización
+title: Personalizar los envíos
 description: Obtenga información sobre cómo personalizar mensajes y utilizar contenido condicional en Campaign
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Personalization
 role: User
 exl-id: 555082a2-1b62-4aa4-b80c-77b1a1ef9491
@@ -36,12 +35,12 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '391'
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '387'
 ht-degree: 100%
 ---
-# Introducción a la personalización{#about-personalization}
+# Personalizar los envíos{#about-personalization}
 
 Con Adobe Campaign, personalice los envíos para realizar envíos de mensajes que coincidan con el perfil y los intereses de cada destinatario.
 

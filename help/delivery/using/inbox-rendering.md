@@ -2,7 +2,6 @@
 product: campaign
 title: Procesamiento de la bandeja de entrada en Campaign
 description: Obtenga información sobre cómo capturar las representaciones de correo electrónico y ponerlas a disposición en un informe dedicado
-badge-v8: label="Also applies to v8" type="Positive" tooltip="Also applies to Campaign v8"
 feature: Inbox Rendering, Monitoring, Email Rendering
 role: User
 exl-id: a3294e70-ac96-4e51-865f-b969624528ce
@@ -44,10 +43,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '312'
-ht-degree: 100%
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
+source-wordcount: '285'
+ht-degree: 98%
 ---
 # Representación de la bandeja de entrada{#inbox-rendering}
 
@@ -59,9 +58,7 @@ Adobe Campaign utiliza la solución de pruebas de correo electrónico basada en 
 >
 >[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/deliverability-management/inbox-rendering){target="_blank"}
 
-## Activación del renderizado de la bandeja de entrada {#activating-inbox-rendering}
-
-[!BADGE On-Premise e híbrido]{type=Caution url="https://experienceleague.adobe.com/docs/campaign-classic/using/installing-campaign-classic/architecture-and-hosting-models/hosting-models-lp/hosting-models.html?lang=es" tooltip="Se aplica solo a implementaciones On-premise e híbridas"}
+## Activación on-premise e híbrida {#on-premise-hybrid-activation}
 
 Para los clientes alojados e híbridos, el servicio de asistencia técnica y consultores de Adobe configuran la renderización de la Bandeja de entrada en la instancia. Para obtener más información, póngase en contacto con su administrador de cuentas de Adobe.
 
