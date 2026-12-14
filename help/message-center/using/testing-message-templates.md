@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Prueba de plantillas de mensaje transaccional
+title: Plantillas de mensaje
 description: Obtenga información acerca de cómo administrar las direcciones semilla en mensajes transaccionales para previsualizarlos y probarlos en Adobe Campaign Classic
 feature: Transactional Messaging, Message Center, Templates
 audience: message-center
@@ -26,12 +26,12 @@ subfeature_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 0fdce84d7da1ff42a406ace8f1a180f6a426646a
-workflow-type: ht
-source-wordcount: '298'
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
+workflow-type: tm+mt
+source-wordcount: '294'
 ht-degree: 100%
 ---
-# Prueba de plantillas de mensaje transaccional {#testing-message-templates}
+# Plantillas de mensaje{#testing-message-templates}
 
 Una vez que su [plantilla de mensaje](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/real-time/transactional-template){target="_blank"} (documentación de Campaign v8) esté lista, siga los pasos que se indican a continuación para previsualizarla y probarla.
 

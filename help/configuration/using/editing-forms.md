@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Editar formularios
+title: Formularios de entrada
 description: Editar formularios
 feature: Configuration
 role: Developer
@@ -29,13 +29,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
 source-wordcount: '150'
 ht-degree: 33%
 ---
 
-# Editar formularios{#editing-forms}
+# Formularios de entrada{#editing-forms}
 
 Los especialistas en marketing y los operadores utilizan formularios de entrada para crear, modificar y previsualizar registros. Forms muestra una representación visual de la información.
 
@@ -43,9 +43,9 @@ Los especialistas en marketing y los operadores utilizan formularios de entrada 
 >
 >Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. Para aprender a crear, modificar y validar formularios de entrada, consulte la documentación de Campaign v8.
 >
->[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
+>[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"}
 
 ## Formularios de entrada en la documentación de Campaign v8 {#v8-documentation}
 
-* [Editar formularios](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentación de Campaign v8): tipos de formularios, imágenes, crear un formulario simple o de varias páginas, modificar un formulario de fábrica y validar formularios.
+* [Editar formularios](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/editing-forms){target="_blank"} (documentación de Campaign v8): tipos de formularios, imágenes, crear un formulario simple o de varias páginas, modificar un formulario de fábrica y validar formularios.
 * [Formularios de entrada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/forms){target="_blank"} (documentación de Campaign v8): estructura, formato, contenedores y controles de formularios de entrada.

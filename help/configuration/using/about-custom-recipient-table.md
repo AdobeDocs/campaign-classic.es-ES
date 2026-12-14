@@ -1,6 +1,6 @@
 ---
 product: campaign
-title: Acerca de la tabla de destinatarios personalizada
+title: Usar una tabla de destinatarios personalizada
 description: Acerca de la tabla de destinatarios personalizada
 feature: Configuration, Custom Resources
 role: User, Developer
@@ -33,9 +33,9 @@ role_v2:
 topic_v2:
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: fbec0d30371fa85a6a3097c79dc25eff5652fd1c
+source-git-commit: 7935eb10dc9985046ba216788ddf56ca379f726b
 workflow-type: tm+mt
-source-wordcount: '374'
+source-wordcount: '375'
 ht-degree: 12%
 ---
 
@@ -47,16 +47,16 @@ Adobe Campaign ofrece una tabla de destinatarios integrada a la que están vincu
 >
 >Como parte del proceso de transición de la versión 7 a 8 de Campaign, toda la documentación de Campaign Classic se ha optimizado y reorganizado. Ahora, las funciones comunes solo están disponibles en el conjunto de documentación de Campaign v8. En esta página se muestran las páginas que describen cómo utilizar una tabla de destinatarios personalizada.
 >
->[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
+>[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"}
 
 ## Uso de una tabla de destinatarios personalizada en la documentación de Campaign v8 {#v8-documentation}
 
-* [Usar una tabla de destinatarios personalizada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentación de Campaign v8): principios, beneficios, recomendaciones y limitaciones.
-* [Características del esquema](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentación de Campaign v8): los esquemas necesarios para una tabla de destinatarios personalizada.
-* [Asignación de destino](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8): cree los esquemas vinculados a la tabla personalizada y a la asignación de destino.
-* [Configuración de la interfaz](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentación de Campaign v8): configure la consola para que funcione con la tabla personalizada.
-* [Direcciones semilla](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (documentación de Campaign v8): utilice direcciones semilla con una tabla personalizada.
-* [Crear filtros](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (documentación de Campaign v8): cree filtros predefinidos para la tabla personalizada.
-* [Crear una lista de perfiles con un flujo de trabajo](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (documentación de Campaign v8): cree listas con un flujo de trabajo de segmentación.
-* [Administrar flujos de trabajo](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (documentación de Campaign v8): base sus flujos de trabajo en la tabla personalizada.
-* [Administrar informes](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (documentación de Campaign v8): adapte los informes que dependen de la tabla de destinatarios predeterminada.
+* [Usar una tabla de destinatarios personalizada](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/custom-recipient){target="_blank"} (documentación de Campaign v8): principios, beneficios, recomendaciones y limitaciones.
+* [Características del esquema](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/schema-characteristics){target="_blank"} (documentación de Campaign v8): los esquemas necesarios para una tabla de destinatarios personalizada.
+* [Asignación de destino](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/target-mapping){target="_blank"} (documentación de Campaign v8): cree los esquemas vinculados a la tabla personalizada y a la asignación de destino.
+* [Configuración de la interfaz](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/configuring-the-interface){target="_blank"} (documentación de Campaign v8): configure la consola para que funcione con la tabla personalizada.
+* [Direcciones semilla](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/seed-addresses){target="_blank"} (documentación de Campaign v8): utilice direcciones semilla con una tabla personalizada.
+* [Crear filtros](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-filters){target="_blank"} (documentación de Campaign v8): cree filtros predefinidos para la tabla personalizada.
+* [Crear una lista de perfiles con un flujo de trabajo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/creating-a-profile-list-with-a-workflow){target="_blank"} (documentación de Campaign v8): cree listas con un flujo de trabajo de segmentación.
+* [Administrar flujos de trabajo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-workflows){target="_blank"} (documentación de Campaign v8): base sus flujos de trabajo en la tabla personalizada.
+* [Administrar informes](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/developer/schemas-forms/managing-reports){target="_blank"} (documentación de Campaign v8): adapte los informes que dependen de la tabla de destinatarios predeterminada.

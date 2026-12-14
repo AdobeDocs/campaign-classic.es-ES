@@ -45,8 +45,8 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 586c6688e2abd3b6e55389bd1fa219d2c596d07d
-workflow-type: ht
+source-git-commit: 42177a5a7f07ed7b20667a89fddaa734ffb150ac
+workflow-type: tm+mt
 source-wordcount: '1002'
 ht-degree: 100%
 ---
@@ -111,8 +111,8 @@ En Adobe Campaign Classic, la **supervisión de la entrega** se administra media
 **Para instalaciones locales**, estas son algunas directrices adicionales sobre la monitorización de la entregabilidad:
 
 * Compruebe regularmente el [rendimiento de envío](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/analytics/reports/ac-reports/global-reports#delivery-throughput){target="_blank"} (documentación de Campaign v8) de toda la plataforma para verificar si es coherente con la configuración original.
-* Compruebe que [los reintentos](delivery-failures-quarantine.md#retries-after-a-delivery-temporary-failure) estén correctamente configurados (30 minutos para el periodo de reintento y más de 20 reintentos) en plantillas de envíos.
-* Compruebe periódicamente si puede acceder al buzón de [rechazados](delivery-failures-quarantine.md#bounce-mail-management) y que la cuenta no esté a punto de caducar.
+* Compruebe que [los reintentos](communication-channels.md) estén correctamente configurados (30 minutos para el periodo de reintento y más de 20 reintentos) en plantillas de envíos.
+* Compruebe periódicamente si puede acceder al buzón de [rechazados](delivery-failures-quarantine.md#bounce-mail-config) y que la cuenta no esté a punto de caducar.
 * Compruebe el rendimiento de cada entrega, accesible desde el [panel de control de entrega](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/monitor/delivery-dashboard){target="_blank"}, para asegurarse de que es coherente con la validez de su contenido (por ejemplo, las “ventas flash” deben entregarse en minutos, no en días).
 * Cuando utilice olas, compruebe que cada una tenga tiempo suficiente para finalizar antes de que se active la siguiente.
 * Compruebe que las cantidades de errores y nuevas [cuarentenas](delivery-failures-quarantine.md) sean coherentes con otros envíos.
@@ -122,7 +122,7 @@ En Adobe Campaign Classic, la **supervisión de la entrega** se administra media
 
 Se pueden realizar acciones específicas al encontrar problemas con los envíos en **implementaciones híbridas/locales**:
 
-* [Problemas de entregas](../../production/using/performance-and-throughput-issues.md#deliverability_issues)
+* [Problemas de entregas](../../production/using/performance-and-throughput-issues.md#deliverability-issues)
 * [Problemas de visualización de imágenes](../../production/using/image-display-issues.md)
 * [Problemas de rendimiento de envíos](delivery-performance-troubleshooting.md)
 * [Problemas de archivos temporales](../../production/using/temporary-files.md): *solo clientes in situ*
