@@ -122,7 +122,7 @@ Se puede exportar el contenido de una lista. Para configurar y ejecutar la expor
 
 ## Suscripción a un servicio {#subscribing-to-a-service}
 
-En la mayoría de los casos, los destinatarios se suscriben a un boletín a través de una página de destino dedicada, como se explica en [esta sección](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Sin embargo, los perfiles de los destinatarios filtrados se pueden suscribir a un servicio (informativo o viral) manualmente. Para ello:
+En la mayoría de los casos, los destinatarios se suscriben a un boletín a través de una página de destino dedicada, como se explica en [esta sección](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}. Sin embargo, los perfiles de los destinatarios filtrados se pueden suscribir a un servicio (informativo o viral) manualmente. Para ello:
 
 1. Seleccione los destinatarios que desee suscribir y haga clic con el botón derecho.
 1. Seleccione **[!UICONTROL Actions > Subscribe selection to a service]**.
@@ -152,4 +152,4 @@ Para comprobar el proceso, diríjase a la pestaña **[!UICONTROL Subscriptions]*
 
 >[!NOTE]
 >
->Para obtener más información sobre la creación y configuración de los servicios de información, consulte [esta página](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.
+>Para obtener más información sobre la creación y configuración de los servicios de información, consulte [esta página](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}.

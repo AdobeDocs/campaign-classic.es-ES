@@ -51,18 +51,18 @@ Adobe Campaign permite crear y administrar servicios informativos, como los bole
 
 >[!TAB Documentación de servicios y suscripciones]
 
-Para obtener más información sobre servicios y suscripciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
+Para obtener más información sobre servicios y suscripciones, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target=_blank}.
 
 
-[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
+[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}
 
 
 >[!TAB Suscripciones y uso compartido]
 
 Obtenga información sobre cómo administrar servicios, suscripciones y el uso compartido de los envíos **en la documentación de Campaign v8**:
 
-* [Administrar suscripciones](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea y administra servicios de información y administra suscripciones.
-* [Marketing viral y social](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: permita que los destinatarios compartan sus envíos con su red y que realicen un seguimiento del uso compartido.
+* [Administrar suscripciones](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/managing-subscriptions){target="_blank"}: crea y administra servicios de información y administra suscripciones.
+* [Marketing viral y social](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/subscriptions-and-referrals/viral-and-social-marketing){target="_blank"}: permita que los destinatarios compartan sus envíos con su red y que realicen un seguimiento del uso compartido.
 
 
 >[!ENDTABS]

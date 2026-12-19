@@ -49,8 +49,8 @@ Para obtener más información sobre las direcciones semilla, consulte la [docum
 
 Aprenda a utilizar las direcciones semilla **en la documentación de Campaign v8**:
 
-* [Caso de uso: seleccionar direcciones semilla según ciertos criterios](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: elija direcciones semilla según ciertos criterios de selección.
-* [Caso de uso: configure la sustitución de campos](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: Rellene los campos vacíos de las direcciones semilla con valores de la lista de destinatarios.
+* [Caso de uso: seleccionar direcciones semilla según ciertos criterios](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-selecting-seed-addresses-on-criteria){target="_blank"}: elija direcciones semilla según ciertos criterios de selección.
+* [Caso de uso: configure la sustitución de campos](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/using-seed-addresses/use-case-configuring-the-field-substitution){target="_blank"}: Rellene los campos vacíos de las direcciones semilla con valores de la lista de destinatarios.
 
 
 >[!ENDTABS]
