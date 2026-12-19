@@ -39,31 +39,31 @@ El módulo Content management permite crear, validar y publicar contenido recurr
 
 >[!TAB Documentación de administración de contenido]
 
-Para obtener más información sobre el módulo de administración de contenido, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}.
+Para obtener más información sobre el módulo de administración de contenido, consulte la [documentación de Campaign v8](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/about-content-management){target=_blank}.
 
 
-[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
+[![imagen](../../assets/do-not-localize/learn-more-button.svg)](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/about-content-management){target="_blank"}
 
 
 >[!TAB Diseño de contenido]
 
 Aprenda a diseñar el contenido **en la documentación de Campaign v8**:
 
-* [Recursos y principios del gestor de contenido](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: Los recursos y principios del módulo.
-* [Usar esquemas de datos en Campaign](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: cree el esquema de datos de su contenido.
-* [Formularios de entrada](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: cree los formularios de entrada utilizados para introducir el contenido.
-* [Formato](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: dé formato al contenido con plantillas de JavaScript y hojas de estilo XSL.
-* [Enriquecer contenido](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: enriquezca el contenido con consultas y tablas vinculadas.
+* [Recursos y principios del gestor de contenido](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/content-manager-resources-and-principles){target="_blank"}: Los recursos y principios del módulo.
+* [Usar esquemas de datos en Campaign](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/data-schemas){target="_blank"}: cree el esquema de datos de su contenido.
+* [Formularios de entrada](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/input-forms){target="_blank"}: cree los formularios de entrada utilizados para introducir el contenido.
+* [Formato](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/formatting){target="_blank"}: dé formato al contenido con plantillas de JavaScript y hojas de estilo XSL.
+* [Enriquecer contenido](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/enriching-content){target="_blank"}: enriquezca el contenido con consultas y tablas vinculadas.
 
 
 >[!TAB Publicación de contenido]
 
 Aprenda a publicar y utilizar el contenido **en la documentación de Campaign v8**:
 
-* [Plantillas de publicación](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: cree las plantillas de publicación.
-* [Usar una plantilla de contenido](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: cree una entrega a partir de una plantilla de contenido.
-* [Caso de uso: crear administración de contenido](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: cree una administración de contenido desde el análisis del contenido hasta su entrega.
-* [Automatizar mediante flujos de trabajo](https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: Automatice la creación, edición y publicación de contenido con un flujo de trabajo.
+* [Plantillas de publicación](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/publication-templates){target="_blank"}: cree las plantillas de publicación.
+* [Usar una plantilla de contenido](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/using-a-content-template){target="_blank"}: cree una entrega a partir de una plantilla de contenido.
+* [Caso de uso: crear administración de contenido](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/use-case-creating-content-management){target="_blank"}: cree una administración de contenido desde el análisis del contenido hasta su entrega.
+* [Automatizar mediante flujos de trabajo](https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/automating-via-workflows){target="_blank"}: Automatice la creación, edición y publicación de contenido con un flujo de trabajo.
 
 
 >[!ENDTABS]

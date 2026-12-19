@@ -158,7 +158,7 @@ La siguiente tabla enumera todos los paquetes integrados de Campaign.
   </tr> 
   <tr> 
    <td> Administrador de contenido<br /> </td> 
-   <td> Crea boletines informativos o sitios web recurrentes y, a continuación, valida y publica los mensajes. <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Más información</a> <br /> </td> 
+   <td> Crea boletines informativos o sitios web recurrentes y, a continuación, valida y publica los mensajes. <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/about-content-management" target="_blank">Más información</a> <br /> </td> 
    <td> </td>
   </tr> 
   <tr> 

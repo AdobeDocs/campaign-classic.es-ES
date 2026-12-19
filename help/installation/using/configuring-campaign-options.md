@@ -318,11 +318,11 @@ El nodo **[!UICONTROL Administration / Platform / Options]** le permite configur
  <tbody> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDir</span> <br /> </td> 
-   <td> Ubicación de los recursos para su publicación en la consola del cliente de Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta sección</a>.<br /> </td> 
+   <td> Ubicación de los recursos para su publicación en la consola del cliente de Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta sección</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmRessourcesDirPreview</span> <br /> </td> 
-   <td> Ubicación de los recursos para la vista previa en la consola del cliente de Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta sección</a>.<br /> </td> 
+   <td> Ubicación de los recursos para la vista previa en la consola del cliente de Adobe Campaign. Consulte <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/formatting" target="_blank">esta sección</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NmsDelivery_DefaultIgnoredImage</span> <br /> </td> 
@@ -342,7 +342,7 @@ El nodo **[!UICONTROL Administration / Platform / Options]** le permite configur
   </tr> 
   <tr> 
    <td> <span class="uicontrol">NcmPublishingDir</span> <br /> </td> 
-   <td> Carpeta raíz para publicaciones.<br /> Para obtener más información sobre la generación de contenido de texto y HTML, consulte <a href="https://experienceleague.adobe.com/en/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">esta sección</a>.<br /> </td> 
+   <td> Carpeta raíz para publicaciones.<br /> Para obtener más información sobre la generación de contenido de texto y HTML, consulte <a href="https://experienceleague.adobe.com/es/docs/campaign/campaign-v8/send/content-management/using-a-content-template" target="_blank">esta sección</a>.<br /> </td> 
   </tr> 
   <tr> 
    <td> <span class="uicontrol">XtkImageUrl</span> <br /> </td> 
